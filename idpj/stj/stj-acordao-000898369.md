@@ -1,0 +1,317 @@
+# AgInt no AgInt no AREsp 1517148 — STJ
+
+- **Recurso:** AgInt no AgInt no AREsp 1517148
+- **Órgão julgador:** TERCEIRA TURMA
+- **Relator:** MOURA RIBEIRO
+- **Data do julgamento:** 16/12/2024
+- **doc_id_jusratio:** stj-acordao-000898369
+- **Fonte:** Jusratio — inteiro teor no portal do STJ
+- **Link:** https://processo.stj.jus.br/SCON/GetInteiroTeorDoAcordao?num_registro=201901665358&dt_publicacao=20/12/2024
+
+---
+
+AgInt no AgInt no AGRAVO EM RECURSO ESPECIAL Nº 1517148 - SP
+                                                 (2019/0166535-8)
+
+                RELATOR                        : MINISTRO MOURA RIBEIRO
+                AGRAVANTE                      : RNN EMPREENDIMENTOS E PARTICIPACOES EIRELI
+                ADVOGADO                       : ALEXANDRE CURY GUERRIERI REZENDE - SP208324
+                AGRAVADO                       : RIBA CONSULTORIA EMPRESARIAL LTDA
+                ADVOGADOS                      : KRIKOR KAYSSERLIAN - SP026797
+                                                 RODRIGO KAYSSERLIAN - SP182650
+                                                 MAURÍCIO CUSTÓDIO DOURADO - SP277737
+                                                 GUILHERME ANDRADE BELO - SP332203
+                                                 MARINA MICHELLETTI TORRES - SP335988
+
+
+                                                                             EMENTA
+
+                                          -+CIVIL E PROCESSO CIVIL. AGRAVO INTERNO NO AGRAVO
+                                          INTERNO NO AGRAVO EM RECURSO ESPECIAL. AÇÃO DE
+                                          COBRANÇA EM FASE DE CUMPRIMENTO DE SENTENÇA.
+                                          DESCONSIDERAÇÃO                            DA           PERSONALIDADE              JURÍDICA.
+                                          SUPERVENIÊNCIA DE DECISÃO QUE TRATOU, DE FORMA
+                                          AMPLA, A REFERIDA DESCONSIDERAÇÃO, COM TRÂNSITO EM
+                                          JULGADO.               PERDA            DE        OBJETO.                RECURSO   ESPECIAL
+                                          PREJUDICADO. DECISÃO MANTIDA. AGRAVO INTERNO NÃO
+                                          PROVIDO.
+                                          1. Depois da interposição do presente apelo nobre, foi proferida
+                                          decisão de mérito nos autos principais, confirmando a liminar que
+                                          havia determinado a inclusão da agravante no polo passivo da ação
+                                          de cobrança, em fase de cumprimento de sentença. Nesse contexto,
+                                          observa-se que o acórdão que originou o presente inconformismo,
+                                          manifestado contra a decisão liminar, não mais produz efeito legal, o
+                                          que torna prejudicado o apelo nobre.
+                                          2. Não sendo a linha argumentativa apresentada capaz de evidenciar
+                                          a inadequação dos fundamentos invocados pela decisão agravada, o
+                                          presente agravo não se revela apto a alterar o conteúdo do julgado
+                                          impugnado, devendo ele ser integralmente mantido em seus próprios
+                                          termos.
+
+
+Documento eletrônico VDA44986571 assinado eletronicamente nos termos do Art.1º §2º inciso III da Lei 11.419/2006
+Signatário(a): PAULO DIAS DE MOURA RIBEIRO Assinado em: 17/12/2024 14:18:47
+Publicação no DJEN/CNJ de 20/12/2024. Código de Controle do Documento: dce383fc-8f8d-4f6e-9965-ea8c39fae6cd
+                                          3. Agravo interno não provido.
+
+                                                                           ACÓRDÃO
+
+                           Vistos e relatados estes autos em que são partes as acima indicadas,
+                acordam os Ministros da TERCEIRA TURMA, por unanimidade, negar provimento ao
+                agravo interno, nos termos do voto do Sr. Ministro Moura Ribeiro.
+                           Os Srs. Ministros Nancy Andrighi, Humberto Martins, Ricardo Villas Bôas
+                Cueva e Carlos Cini Marchionatti (Desembargador Convocado TJRS) votaram com o
+                Sr. Ministro Relator.
+                           Presidiu o julgamento o Sr. Ministro Humberto Martins.
+
+                                 Brasília, 17 de dezembro de 2024.
+
+
+
+                                                               Ministro MOURA RIBEIRO
+                                                                         Relator
+
+
+
+
+Documento eletrônico VDA44986571 assinado eletronicamente nos termos do Art.1º §2º inciso III da Lei 11.419/2006
+Signatário(a): PAULO DIAS DE MOURA RIBEIRO Assinado em: 17/12/2024 14:18:47
+Publicação no DJEN/CNJ de 20/12/2024. Código de Controle do Documento: dce383fc-8f8d-4f6e-9965-ea8c39fae6cd
+                          AgInt no AgInt no AGRAVO EM RECURSO ESPECIAL Nº 1517148 - SP
+                                                 (2019/0166535-8)
+
+                RELATOR                        : MINISTRO MOURA RIBEIRO
+                AGRAVANTE                      : RNN EMPREENDIMENTOS E PARTICIPACOES EIRELI
+                ADVOGADO                       : ALEXANDRE CURY GUERRIERI REZENDE - SP208324
+                AGRAVADO                       : RIBA CONSULTORIA EMPRESARIAL LTDA
+                ADVOGADOS                      : KRIKOR KAYSSERLIAN - SP026797
+                                                 RODRIGO KAYSSERLIAN - SP182650
+                                                 MAURÍCIO CUSTÓDIO DOURADO - SP277737
+                                                 GUILHERME ANDRADE BELO - SP332203
+                                                 MARINA MICHELLETTI TORRES - SP335988
+
+
+                                                                             EMENTA
+
+                                          -+CIVIL E PROCESSO CIVIL. AGRAVO INTERNO NO AGRAVO
+                                          INTERNO NO AGRAVO EM RECURSO ESPECIAL. AÇÃO DE
+                                          COBRANÇA EM FASE DE CUMPRIMENTO DE SENTENÇA.
+                                          DESCONSIDERAÇÃO                            DA           PERSONALIDADE              JURÍDICA.
+                                          SUPERVENIÊNCIA DE DECISÃO QUE TRATOU, DE FORMA
+                                          AMPLA, A REFERIDA DESCONSIDERAÇÃO, COM TRÂNSITO EM
+                                          JULGADO.               PERDA            DE        OBJETO.                RECURSO   ESPECIAL
+                                          PREJUDICADO. DECISÃO MANTIDA. AGRAVO INTERNO NÃO
+                                          PROVIDO.
+                                          1. Depois da interposição do presente apelo nobre, foi proferida
+                                          decisão de mérito nos autos principais, confirmando a liminar que
+                                          havia determinado a inclusão da agravante no polo passivo da ação
+                                          de cobrança, em fase de cumprimento de sentença. Nesse contexto,
+                                          observa-se que o acórdão que originou o presente inconformismo,
+                                          manifestado contra a decisão liminar, não mais produz efeito legal, o
+                                          que torna prejudicado o apelo nobre.
+                                          2. Não sendo a linha argumentativa apresentada capaz de evidenciar
+                                          a inadequação dos fundamentos invocados pela decisão agravada, o
+                                          presente agravo não se revela apto a alterar o conteúdo do julgado
+                                          impugnado, devendo ele ser integralmente mantido em seus próprios
+                                          termos.
+
+
+Documento eletrônico VDA45029551 assinado eletronicamente nos termos do Art.1º §2º inciso III da Lei 11.419/2006
+Signatário(a): PAULO DIAS DE MOURA RIBEIRO Assinado em: 18/12/2024 19:01:47
+Código de Controle do Documento: 30818b39-c102-4a8a-bca6-e483b438f6e0
+                                          3. Agravo interno não provido.
+
+                                                                          RELATÓRIO
+
+                                 Trata-se de agravo interno interposto por RNN EMPREENDIMENTOS E
+                PARTICIPAÇÕES EIRELI (RNN) contra decisão monocrática de minha relatoria, assim
+                ementada:
+
+
+                                                   PROCESSO CIVIL. AGRAVO INTERNO NO AGRAVO EM RECURSO
+                                                   ESPECIAL.  RECONSIDERAÇÃO          DA  DECISÃO. AÇÃO   DE
+                                                   COBRANÇA EM FASE DE CUMPRIMENTO DE SENTENÇA.
+                                                   DESCONSIDERAÇÃO          DA     PERSONALIDADE    JURÍDICA.
+                                                   SUPERVENIÊNCIA DE DECISÃO QUE TRATOU, DE FORMA
+                                                   AMPLA, A REFERIDA DESCONSIDERAÇÃO, COM TRÂNSITO EM
+                                                   JULGADO.   PERDA      DE     OBJETO.  RECURSO    ESPECIAL
+                                                   PREJUDICADO (e-STJ, fl. 1.634).
+
+
+
+                                 Nas razões do presente inconformismo, RNN defendeu que (1) a
+                impugnação a execução não pode substituir o procedimento obrigatório de Incidente de
+                Desconsideração da Personalidade Jurídica; (2) não pode uma das partes que foram
+                incluídas por redirecionamento da execução ter seu direito a se defender de um
+                Incidente de Desconsideração da Personalidade Jurídica, como é o caso da ROFER,
+                processo (0017183- 09.2022.8.26.0100) tendo em vista que Vossa Excelência deu
+                provimento ao recurso especial deles mesmo com o julgamento da impugnação
+                desfavorável; (3) é a agravante, ser impedida de se defender por também ter
+                impugnado a execução que nunca poderia ser redirecionada em face dela sem o
+                devido procedimento processual, sendo que a ROFER também impugnou a execução;
+                (4) a decisão deve ser reformada por ofensa ao princípio constitucional da ampla
+                defesa, e ainda, não pode ter “dois pesos e duas medidas” para quem está na mesma
+                situação, ou seja, a agravante ter seu direito ao devido processo legal violado (direito
+                ao procedimento dos artigos 133 e ss do CPC) e a ROFER ter seu devido direito ao
+                processo legal atendido pela mesmo órgão e Ministro, que deu provimento ao recurso
+                especial e determinou a anulação do redirecionamento da execução; e (5) em
+                nenhuma hipótese pode a decisão de uma impugnação a execução ter efeito
+                determinante sobre a obrigatoriedade, para se redirecionar uma execução, de fazer o
+                Incidente de Desconsideração da Personalidade Jurídica nos termos dos artigos 133 e
+                ss. do Código de Processo Civil (e-STJ, fls. 1.640/1.645).
+
+                                 Foi apresentada impugnação (e-STJ, fls. 1.692/1.702).
+
+                                 É o relatório.
+
+
+
+
+Documento eletrônico VDA45029551 assinado eletronicamente nos termos do Art.1º §2º inciso III da Lei 11.419/2006
+Signatário(a): PAULO DIAS DE MOURA RIBEIRO Assinado em: 18/12/2024 19:01:47
+Código de Controle do Documento: 30818b39-c102-4a8a-bca6-e483b438f6e0
+                                                                               VOTO
+
+                                 O inconformismo não merece acolhimento, porque a linha argumentativa
+                apresentada por RNN é incapaz de evidenciar o desacerto da decisão unipessoal.
+
+                                 O apelo nobre está, consoante já consignado no julgado impugnado,
+                prejudicado.
+
+                                 Isso porque, conforme relatado na decisão agravada, depois da interposição
+                do presente apelo nobre, foi proferida decisão de mérito nos autos principais que, após
+                a dilação probatória e em juízo de cognição exauriente, confirmou a liminar
+                anteriormente             deferida        para       “determinar           a     inclusão          definitiva   da   ROFER
+                ADMINISTRAÇÃO                    E      CONSTRUÇÃO                  LTDA.         E      RNN        EMPREENDIMENTOS
+                PARTICIPAÇÕES EIRELI no polo passivo da presente demanda” (e-STJ, fls.
+                1.561/1.569).
+
+                                 Além disso, contra essa referida decisão de mérito, a RNN interpôs o Agravo
+                de Instrumento nº.2260567-18.2019.8.26.0000, o qual, também, foi desprovido pelo Eg.
+                Tribunal de Justiça de São Paulo, nos termos do acórdão anexo (Doc.2), o que ensejou
+                a interposição do Agravo em Recurso Especial nº.1825867/SP que, por sua vez,
+                também foi inadmitido por decisão monocrática do Excelentíssimo Ministro Presidente
+                desse Eg. STJ, pois manifestamente intempestivo (e-STJ, fls. 1.561/1.569).
+
+                                 Por sua vez, conforme informações desta Corte, o AREsp n. 1.825.867/SP,
+                que se insurgia contra a decisão colacionada aos autos à e-STJ, fls. 1.539/1.543, a
+                qual acolheu, de forma ampla, o pedido de desconsideração da personalidade jurídica,
+                para determinar a inclusão definitiva de ROFER ADMINISTRAÇÃO E CONSTRUÇÃO
+                LTDA e RNN EMPREENDIMENTOS PARTICIPAÇÕES EIRELI no polo passivo da
+                presente demanda, transitou em julgado aos 14/12/2021.
+
+                                 Nesse contexto, conforme foi destacado no julgado agravado, observa-se
+                que o acórdão que originou o presente inconformismo, manifestado contra a decisão
+                liminar, não mais produz efeito legal, o que torna prejudicado o apelo nobre.
+
+                                 Por derradeiro, acrescento que, ao contrário do que RNN quer fazer crer,
+                toda a matéria de defesa relativa ao pedido de desconsideração da personalidade
+                jurídica devem, ou deveriam, ser tratadas no Juízo de primeiro grau, instância
+                competente para análise da prova.
+
+                                 Nesse contexto, não sendo a linha argumentativa apresentada capaz de
+                evidenciar a inadequação dos fundamentos invocados pela decisão agravada, o
+                presente agravo não se revela apto a alterar o conteúdo do julgado impugnado,
+
+
+Documento eletrônico VDA45029551 assinado eletronicamente nos termos do Art.1º §2º inciso III da Lei 11.419/2006
+Signatário(a): PAULO DIAS DE MOURA RIBEIRO Assinado em: 18/12/2024 19:01:47
+Código de Controle do Documento: 30818b39-c102-4a8a-bca6-e483b438f6e0
+                devendo ele ser integralmente mantido em seus próprios termos.
+
+                                 Nessas condições, NEGO PROVIMENTO ao agravo interno.
+
+                                 É o voto.
+
+                                 Advirta-se que eventual recurso interposto contra este acórdão estará sujeito
+                às normas do CPC, inclusive no que tange ao cabimento de multa (arts. 77, §§ 1º e 2º,
+                e 1.026, § 2º, ambos do CPC).
+
+
+
+
+Documento eletrônico VDA45029551 assinado eletronicamente nos termos do Art.1º §2º inciso III da Lei 11.419/2006
+Signatário(a): PAULO DIAS DE MOURA RIBEIRO Assinado em: 18/12/2024 19:01:47
+Código de Controle do Documento: 30818b39-c102-4a8a-bca6-e483b438f6e0
+                                                              TERMO DE JULGAMENTO
+                                                                      TERCEIRA TURMA
+                                                                                 AgInt no AgInt no AREsp 1.517.148 / SP
+                Número Registro: 2019/0166535-8                                                                    PROCESSO ELETRÔNICO
+                Número de Origem:
+                000896151019 06151011119898260100 11911989                                  20936541720178260000         583001989615101
+                5830019896151010 6151011119898260100 896151019
+                Sessão Virtual de 10/12/2024 a 16/12/2024
+
+                Relator do AgInt no AgInt
+
+                Exmo. Sr. Ministro MOURA RIBEIRO
+
+                Presidente da Sessão
+
+                Exmo. Sr. Ministro HUMBERTO MARTINS
+
+                Secretário
+
+                Bela. MARIA AUXILIADORA RAMALHO DA ROCHA
+
+
+                                                                           AUTUAÇÃO
+
+
+                AGRAVANTE : RNN EMPREENDIMENTOS E PARTICIPACOES EIRELI
+                ADVOGADO : ALEXANDRE CURY GUERRIERI REZENDE - SP208324
+                AGRAVADO : TRAVESSIA SECURITIZADORA DE CREDITOS MERCANTIS XXV
+                            S.A.
+                ADVOGADOS : KRIKOR KAYSSERLIAN - SP026797
+                            RODRIGO KAYSSERLIAN - SP182650
+                            MAURÍCIO CUSTÓDIO DOURADO - SP277737
+                            GUILHERME ANDRADE BELO - SP332203
+                            MARINA MICHELLETTI TORRES - SP335988
+                            BRUNO DE MELLO LIGIERI - SP418369
+                            BRUNO ARAUJO DOS SANTOS - SP426403
+                            DENIS DA SILVA - SP408258
+                            PHILIP NICOLAS BATISTA - SP454416
+                            AMANDA RIBEIRO DIAS - SP497378
+                            PATRICIA RIOS SALLES DE OLIVEIRA - SP156383
+                            FLÁVIA NAPOLI BITTAR - SP511888
+
+                ASSUNTO               : DIREITO CIVIL - EMPRESAS - SOCIEDADE - DESCONSIDERAÇÃO DA
+                                        PERSONALIDADE JURÍDICA
+
+
+
+Documento eletrônico VDA44972673 assinado eletronicamente nos termos do Art.1º §2º inciso III da Lei 11.419/2006
+Signatário(a): SISTEMA JUSTIÇA - SERVIÇOS AUTOMÁTICOS, Assinado em: 17/12/2024 00:25:12
+Código de Controle do Documento: 012fe1bf-ab9e-4961-97e0-0f46b0033b14
+                                                                     AGRAVO INTERNO
+
+
+                AGRAVANTE                   : RNN EMPREENDIMENTOS E PARTICIPACOES EIRELI
+                ADVOGADO                    : ALEXANDRE CURY GUERRIERI REZENDE - SP208324
+                AGRAVADO                    : RIBA CONSULTORIA EMPRESARIAL LTDA
+                ADVOGADOS                   : KRIKOR KAYSSERLIAN - SP026797
+                                              RODRIGO KAYSSERLIAN - SP182650
+                                              MAURÍCIO CUSTÓDIO DOURADO - SP277737
+                                              GUILHERME ANDRADE BELO - SP332203
+                                              MARINA MICHELLETTI TORRES - SP335988
+
+
+                                                                              TERMO
+
+                            "A TERCEIRA TURMA, por unanimidade, negou provimento ao agravo interno, nos
+                termos do voto do Sr. Ministro Moura Ribeiro."
+                            Os Srs. Ministros Nancy Andrighi, Humberto Martins, Ricardo Villas Bôas Cueva e
+                Carlos Cini Marchionatti (Desembargador Convocado TJRS) votaram com o Sr. Ministro
+                Relator. Presidiu o julgamento o Sr. Ministro Humberto Martins.
+
+
+
+
+                                                            Brasília, 16 de dezembro de 2024
+
+
+
+
+Documento eletrônico VDA44972673 assinado eletronicamente nos termos do Art.1º §2º inciso III da Lei 11.419/2006
+Signatário(a): SISTEMA JUSTIÇA - SERVIÇOS AUTOMÁTICOS, Assinado em: 17/12/2024 00:25:12
+Código de Controle do Documento: 012fe1bf-ab9e-4961-97e0-0f46b0033b14
