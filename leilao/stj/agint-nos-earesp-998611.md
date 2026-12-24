@@ -1,0 +1,273 @@
+# Inteiro teor — STJ — AgInt nos EAREsp 998611
+
+- doc_id_jusratio: stj-acordao-000615583
+- fonte: https://api.jusratio.com.br/v1/docs/stj-acordao-000615583/inteiro-teor
+- rota: api
+- captura: 2026-12-23T19:34:48
+
+---
+
+AgInt nos EMBARGOS DE DIVERGÊNCIA EM AGRAVO EM RECURSO
+ESPECIAL Nº 998.611 - PR (2016/0269017-5)
+
+RELATOR                   : MINISTRO GURGEL DE FARIA
+AGRAVANTE                 : COOPERATIVA DE LATICÍNIOS CURITIBA LTDA
+ADVOGADOS                 : MANOEL CAETANO FERREIRA FILHO - PR008749
+                            THOMÉ SABBAG NETO E OUTRO(S) - PR051248
+AGRAVADO                  : MUNICÍPIO DE SÃO JOSÉ DOS PINHAIS
+PROCURADOR                : THAIS BAZZANEZE E OUTRO(S) - PR050524
+                                               EMENTA
+                            PROCESSUAL CIVIL. EMBARGOS DE DIVERGÊNCIA.
+                            DESAPROPRIAÇÃO. IMISSÃO PROVISÓRIA NA POSSE. DATA
+                            DA CONFECÇÃO DO LAUDO PERICIAL. LONGO PERÍODO.
+                            VALORIZAÇÃO EXACERBADA. JUSTA INDENIZAÇÃO.
+                            VALOR DO IMÓVEL AFERIDO NA DATA DA IMISSÃO NA
+                            POSSE. EXCEPCIONALIDADE RECONHECIDA NO ARESTO
+                            EMBARGADO. PARADIGMAS. AUSÊNCIA DE COTEJO
+                            ANALÍTICO E DE SIMILITUDE FÁTICA.
+                            1. O Plenário do STJ decidiu que "aos recursos interpostos com
+                            fundamento no CPC/2015 (relativos a decisões publicadas a partir de 18
+                            de março de 2016) serão exigidos os requisitos de admissibilidade
+                            recursal na forma do novo CPC" (Enunciado Administrativo n. 3).
+                            2. O Superior Tribunal de Justiça firmou o entendimento de que, para a
+                            comprovação da divergência jurisprudencial, não basta ao recorrente
+                            transcrever trechos de ementas dos julgados apontados como
+                            paradigmas, sendo necessária a realização do cotejo analítico, a fim de
+                            evidenciar a similitude fática das situações e a divergência de
+                            interpretações entre os julgados confrontados, o que não ocorreu na
+                            espécie.
+                            3. Hipótese em que, no acórdão embargado, nos autos da ação de
+                            desapropriação, foi reconhecida a excepcionalidade do caso sub judice,
+                            para se afastar a regra geral da contemporaneidade, mantendo-se o
+                            aresto recorrido, no qual foi utilizado parâmetro distinto da avaliação
+                            judicial do perito – valorização do imóvel de aproximadamente 500%
+                            (quinhentos por cento) ocorrida no período de 6 (seis) anos entre a
+                            imissão na posse e a confecção do laudo pericial – para fixar o justo
+                            preço da indenização.
+                            4.Agravo interno desprovido.
+
+
+                                                  ACÓRDÃO
+
+                        Vistos, relatados e discutidos os autos em que são partes as acima
+indicadas, acordam os Ministros da Primeira Seção do Superior Tribunal de Justiça, por
+unanimidade, negar provimento ao agravo interno, nos termos do voto do Sr. Ministro Relator.
+Os Srs. Ministros Herman Benjamin, Napoleão Nunes Maia Filho, Og Fernandes, Benedito
+Gonçalves, Assusete Magalhães, Sérgio Kukina e Regina Helena Costa votaram com o Sr.
+Ministro Relator. Ausente, justificadamente, o Sr. Ministro Francisco Falcão.
+
+Documento: 1677737 - Inteiro Teor do Acórdão - Site certificado - DJe: 03/04/2018   Página 1 de 4
+                             Brasília, 22 de fevereiro de 2018 (Data do julgamento).
+
+
+
+
+                                     MINISTRO GURGEL DE FARIA
+
+                                                      Relator
+
+
+
+
+Documento: 1677737 - Inteiro Teor do Acórdão - Site certificado - DJe: 03/04/2018      Página 2 de 4
+AgInt nos EMBARGOS DE DIVERGÊNCIA EM AGRAVO EM RECURSO
+ESPECIAL Nº 998.611 - PR (2016/0269017-5)
+
+
+                                                RELATÓRIO
+
+                             O EXMO. SR. MINISTRO GURGEL DE FARIA (Relator):
+
+                       Trata-se de agravo interno manejado pela COOPERATIVA DE
+LATICÍNIOS CURITIBA LTDA. contra decisão por mim proferida (e-STJ fls. 1.452/1.455),
+em que indeferi liminarmente os embargos de divergência, por ausência de similitude entre os
+acórdãos confrontados.
+
+                      Sustenta que, ao contrário do asseverado na decisão impugnada, os
+acórdãos paradigmas proferidos nos autos do REsp n. 1.401.189/RN e do REsp n. 1.130.041/PR,
+ambos deste Órgão colegiado, autorizam a oposição dos embargos de divergência.
+
+                        Para tanto, aduz que o dissenso entre o acórdão embargado e os
+aludidos julgados da Primeira Turma do STJ, no que tange ao "marco temporal adequado para a
+fixação do valor indenizatório, em caso de desapropriação", mostra-se devidamente
+caracterizado.
+
+                         Afirma que os acórdãos apontados como paradigmas consideraram a
+data da imissão na posse irrelevante para a fixação do quantum indenizatório e tomaram como
+base o valor do imóvel na data da sua avaliação, enquanto o aresto embargado concluiu que o
+cálculo da justa indenização deve ter como parâmetro o valor do imóvel na época da emissão na
+posse do expropriante.
+
+                        Ressalta que a jurisprudência desta Corte de Justiça é pacífica em
+adotar a data da avaliação judicial (arts. 26 do Decreto-Lei n. 3.365/1941 e 12 da LC n. 76/1993)
+como parâmetro para a fixação da indenização, sendo irrelevante a data da imissão na posse.
+
+                         Defende que "o acórdão embargado diverge da Jurisprudência dessa e.
+Primeira Turma justamente por considerar a situação fática dos autos excepcional, e hábil a
+justificar a exceção da regra de que o valor da indenização será contemporâneo à data da
+avaliação" (e-STJ fl. 1.467).
+
+                        Por fim, registra que, no caso em apreço, "decorreram seis anos e dois
+meses entre a data da imissão na posse e a data da realização da perícia. Nos autos do REsp n.
+1.130.041/PR a perícia judicial foi realizada, a seu turno, quase quatro anos e meio após o
+INCRA se imitir na posse do respectivo imóvel. Ou seja, não há diferença significativa entre o
+intervalo de tempo decorrido entre a imissão na posse e a avaliação judicial no presente caso, de
+um lado, e nos autos do referido paradigma, do outro" (e-STJ fls. 1.467/1.468).
+
+                             Impugnação apresentada às e-STJ fls. 1.473/1.476.
+
+                             É o relatório.
+
+Documento: 1677737 - Inteiro Teor do Acórdão - Site certificado - DJe: 03/04/2018   Página 3 de 4
+AgInt nos EMBARGOS DE DIVERGÊNCIA EM AGRAVO EM RECURSO
+ESPECIAL Nº 998.611 - PR (2016/0269017-5)
+
+
+
+                                                      VOTO
+
+                             O EXMO. SR. MINISTRO GURGEL DE FARIA (Relator):
+
+                       De notar, inicialmente, que o Plenário do STJ estabeleceu que "aos
+recursos interpostos com fundamento no CPC/2015 (relativos a decisões publicadas a partir de
+18 de março de 2016) serão exigidos os requisitos de admissibilidade recursal na forma do novo
+CPC" (Enunciado Administrativo n. 3).
+
+                         Feita tal anotação, observa-se que o agravante não se conforma com o
+entendimento adotado na decisão agravada, em relação aos acórdãos da Segunda Turma
+apontados como paradigmas, no sentido de que, nos termos do art. 1.043, §3º, do CPC/2015, em
+regra, não é possível o exame de embargos de divergência fundados em acórdãos proferidos por
+uma mesma Turma, sendo excetuada apenas a hipótese em que a composição do órgão julgador
+tenha sofrido alteração em mais da metade de seus membros, considerado o período entre a data
+do julgamento do acórdão paradigma e a data do julgamento do acórdão recorrido, o que não
+ocorreu na hipótese dos autos.
+
+                        No que tange aos julgados da Primeira Turma (REsp 1.401.189/RN, Rel.
+Min. Olindo Menezes – desembargador convidado do TRF 1ª Região – DJe 13/10/2015; REsp
+1.130.041/PR, Rel. Min. Benedito Gonçalves, DJe 28.08.2012), o agravante não apresenta
+argumentos suficientes para reformar a decisão ora impugnada.
+
+                         Com efeito, o Superior Tribunal de Justiça firmou o entendimento de que,
+para a comprovação da divergência jurisprudencial, não basta ao recorrente transcrever trechos
+de ementas dos julgados apontados como paradigmas, sendo necessária a realização do cotejo
+analítico, a fim de evidenciar a similitude fática das situações e a divergência de interpretações
+entre os julgados confrontados (art. 1.043, § 4º, do CPC/1973, c/c o art. 266, §4, do RISTJ). Tal
+exigência não foi cumprida na espécie.
+
+                             A propósito, veja-se:
+                             PROCESSUAL CIVIL. AGRAVO INTERNO NOS EMBARGOS DE
+                             DIVERGÊNCIA EM RECURSO ESPECIAL. EXECUÇÃO. DEPÓSITO PARA
+                             GARANTIA DO JUÍZO. RESPONSABILIDADE POR JUROS E CORREÇÃO.
+                             DÍVIDA NÃO DEPOSITADA INTEGRALMENTE. REFORÇO DE PENHORA.
+                             ACÓRDÃO EMBARGADO PUBLICADO NA VIGÊNCIA DO CPC/1973. FALTA
+                             DE SIMILITUDE FÁTICA. NÃO CABIMENTO. DECISÃO MANTIDA. 1.
+                             Conforme a orientação jurisprudencial firmada no STJ, ratificada no texto do art.
+                             1.043, § 4º, do CPC/2015, a demonstração do dissenso interpretativo, suscitado
+                             em sede de embargos de divergência, exige o cotejo analítico entre o julgado
+                             paradigma e o embargado mediante a transcrição de trechos que revelem a
+                             similitude fática e jurídica entre os casos confrontados, a fim de evidenciar que,
+                             diante do mesmo contexto fático, foram adotadas conclusões diferentes quanto
+                             ao direito federal aplicável.
+
+Documento: 1677737 - Inteiro Teor do Acórdão - Site certificado - DJe: 03/04/2018            Página 4 de 4
+                             (...)
+                             3. Não se podem admitir embargos de divergência quando inexistente a
+                             indispensável semelhança fático-processual entre os arestos confrontados.
+                             (...)
+                             5. O acórdão ora embargando, entretanto, reconheceu que a importância
+                             depositada e posteriormente levantada representava apenas parte da dívida.
+                             6. Agravo interno a que se nega provimento. (AgInt nos EREsp 1436075/RS,
+                             Relator Ministro ANTONIO CARLOS FERREIRA, Órgão Julgador S2 -
+                             SEGUNDA SEÇÃO, DJe 30/10/2017)
+
+                             PROCESSUAL CIVIL. ADMINISTRATIVO. AGRAVO INTERNO NOS
+                             EMBARGOS DE DECLARAÇÃO NOS EMBARGOS DE DIVERGÊNCIA EM
+                             AGRAVO EM RECURSO ESPECIAL. CÓDIGO DE PROCESSO CIVIL DE 2015.
+                             APLICABILIDADE. DISSÍDIO JURISPRUDENCIAL NÃO COMPROVADO.
+                             AUSÊNCIA DE COTEJO ANALÍTICO E DE SIMILITUDE FÁTICA.
+                             EMBARGOS DE DIVERGÊNCIA CONTRA DECISÃO MONOCRÁTICA.
+                             DESCABIMENTO. ARGUMENTOS INSUFICIENTES PARA DESCONSTITUIR
+                             A DECISÃO ATACADA.
+                             I - Consoante o decidido pelo Plenário desta Corte na sessão realizada em
+                             09.03.2016, o regime recursal será determinado pela data da publicação do
+                             provimento jurisdicional impugnado. In casu, aplica-se o Código de Processo
+                             Civil de 2015.
+                             II - Verifico que a parte agravante não demonstrou a divergência entre os
+                             julgados proferidos na forma preconizada pelo art. 266, § 1º, do Regimento
+                             Interno desta Corte. Ou seja, deixou de proceder ao cotejo analítico entre os
+                             arestos confrontados, com o escopo de demonstrar que partiram de situações
+                             fático-jurídicas idênticas e adotaram conclusões discrepantes.
+                             III - A Agravante deve transcrever os trechos dos acórdãos que teriam o
+                             condão de configurar o dissídio interpretativo, mencionando as circunstâncias
+                             dos casos confrontados e a adoção de entendimento diverso em situações
+                             semelhantes, sendo insuficiente, para tanto, a mera transcrição de ementas.
+                             IV - (...)
+                             V - A Agravante não apresenta, no agravo, argumentos suficientes para
+                             desconstituir a decisão recorrida.
+                             VI - Agravo Interno improvido. (AgInt nos EDcl nos EAREsp 382995/MG,
+                             Relatora Ministra REGINA HELENA COSTA, Órgão Julgador S1 - PRIMEIRA
+                             SEÇÃO, DJe 01/08/2017)
+                        Ademais, da leitura das ementas dos acórdãos paradigmáticos desta
+Turma, não se vislumbra a excepcionalidade apontada no julgado ora embargado, em que foi
+afastada a regra geral da contemporaneidade e mantido o aresto recorrido, no qual foi utilizado
+parâmetro distinto da avaliação judicial do perito – valorização do imóvel de aproximadamente
+500% (quinhentos por cento) ocorrida no período de 6 (seis) anos entre a imissão da posse e a
+confecção do laudo pericial – para fixar o justo preço da indenização
+
+                             Ante o exposto, NEGO PROVIMENTO ao agravo interno.
+
+                             É como voto.
+
+
+
+
+Documento: 1677737 - Inteiro Teor do Acórdão - Site certificado - DJe: 03/04/2018         Página 5 de 4
+                                     CERTIDÃO DE JULGAMENTO
+                                         PRIMEIRA SEÇÃO
+
+                                                                                         AgInt nos
+Número Registro: 2016/0269017-5                    PROCESSO ELETRÔNICO              EAREsp 998.611 /
+                                                                                                 PR
+
+
+Números Origem: 00073495520058160035 1237169603 1237169605 7349552005 73495520058160035
+
+PAUTA: 22/02/2018                                                                   JULGADO: 22/02/2018
+
+Relator
+Exmo. Sr. Ministro GURGEL DE FARIA
+Presidente da Sessão
+Exmo. Sr. Ministro MAURO CAMPBELL MARQUES
+Subprocurador-Geral da República
+Exmo. Sr. Dr. FLAVIO GIRON
+Secretária
+Bela. Carolina Véras
+
+                                                 AUTUAÇÃO
+EMBARGANTE               : COOPERATIVA DE LATICÍNIOS CURITIBA LTDA
+ADVOGADOS                : MANOEL CAETANO FERREIRA FILHO - PR008749
+                           THOMÉ SABBAG NETO E OUTRO(S) - PR051248
+EMBARGADO                : MUNICÍPIO DE SÃO JOSÉ DOS PINHAIS
+PROCURADOR               : THAIS BAZZANEZE E OUTRO(S) - PR050524
+
+ASSUNTO: DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO - Intervenção
+          do Estado na Propriedade - Desapropriação
+
+                                            AGRAVO INTERNO
+AGRAVANTE                : COOPERATIVA DE LATICÍNIOS CURITIBA LTDA
+ADVOGADOS                : MANOEL CAETANO FERREIRA FILHO - PR008749
+                           THOMÉ SABBAG NETO E OUTRO(S) - PR051248
+AGRAVADO                 : MUNICÍPIO DE SÃO JOSÉ DOS PINHAIS
+PROCURADOR               : THAIS BAZZANEZE E OUTRO(S) - PR050524
+
+                                                 CERTIDÃO
+         Certifico que a egrégia PRIMEIRA SEÇÃO, ao apreciar o processo em epígrafe na
+sessão realizada nesta data, proferiu a seguinte decisão:
+         "A Seção, por unanimidade, negou provimento ao agravo interno, nos termos do voto do
+Sr. Ministro Relator."
+         Os Srs. Ministros Herman Benjamin, Napoleão Nunes Maia Filho, Og Fernandes,
+Benedito Gonçalves, Assusete Magalhães, Sérgio Kukina e Regina Helena Costa votaram com o Sr.
+Ministro Relator.
+         Ausente, justificadamente, o Sr. Ministro Francisco Falcão.
+
+Documento: 1677737 - Inteiro Teor do Acórdão - Site certificado - DJe: 03/04/2018        Página 6 de 4
