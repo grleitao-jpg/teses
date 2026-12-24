@@ -1,0 +1,569 @@
+# Inteiro teor — STJ — AgInt no AREsp 1180681
+
+- doc_id_jusratio: stj-acordao-000669901
+- fonte: https://api.jusratio.com.br/v1/docs/stj-acordao-000669901/inteiro-teor
+- rota: api
+- captura: 2026-12-23T13:52:08
+
+---
+
+AgInt no AGRAVO EM RECURSO ESPECIAL Nº 1.180.681 - PR (2017/0253894-6)
+
+RELATORA            : MINISTRA MARIA ISABEL GALLOTTI
+AGRAVANTE           : RAFAEL LUDUVICO
+AGRAVANTE           : MARIA APARECIDA NARDO LUDUVICO
+AGRAVANTE           : HERBERT LUDUVICO
+ADVOGADOS           : PÉRICLES LANDGRAF ARAÚJO DE OLIVEIRA - PR018294
+                      HENRIQUE JAMBISKI PINTO DOS SANTOS - PR031694
+                      FAUSTO LUÍS MORAIS DA SILVA - PR036427
+                      MATHEUS CASTANHEIRA COSTA - PR069515
+                      FERNANDA MORIMOTO BREGOLA - PR080422
+AGRAVADO            : BANCO CNH INDUSTRIAL CAPITAL S.A
+ADVOGADOS           : JOÃO LEONELHO GABARDO FILHO E OUTRO(S) - PR016948
+                      CÉSAR AUGUSTO TERRA E OUTRO(S) - PR017556
+                                        EMENTA
+AGRAVO INTERNO. AGRAVO EM RECURSO ESPECIAL. CONTRATO BANCÁRIO.
+EMBARGOS À EXECUÇÃO. LIMITAÇÃO DE JUROS REMUNERATÓRIOS.
+ABUSIVIDADE. AUSÊNCIA. CONFIGURAÇÃO (CARACTERIZAÇÃO) DA MORA.
+ENCARGOS DO PERÍODO DE NORMALIDADE CONTRATUAL. REGULARIDADE.
+PRORROGAÇÃO DE DÍVIDA RURAL. REEXAME DE PROVAS. FALTA DE
+IMPUGNAÇÃO A FUNDAMENTO DO ACÓRDÃO RECORRIDO.
+1. O reconhecimento da validade dos encargos financeiros exigidos no período da
+normalidade contratual (juros remuneratórios e capitalização) implica a caracterização
+da mora. Precedentes.
+2. Não cabe, em recurso especial, reexaminar matéria fático-probatória e a
+interpretação de cláusulas contratuais (Súmulas 5 e 7/STJ).
+3. Inviável o recurso especial que não impugna os fundamentos do acórdão recorrido
+(Súmula 283/STF).
+4. Agravo interno a que se nega provimento.
+
+                                                  ACÓRDÃO
+
+               A Quarta Turma, por unanimidade, negou provimento ao agravo interno,
+nos termos do voto da Sra. Ministra Relatora. Os Srs. Ministros Antonio Carlos Ferreira
+(Presidente), Marco Buzzi e Raul Araújo votaram com a Sra. Ministra Relatora.
+              Ausente, justificadamente, o Sr. Ministro Luis Felipe Salomão.
+
+                     Brasília (DF), 21 de março de 2019(Data do Julgamento)
+
+
+                                 MINISTRA MARIA ISABEL GALLOTTI
+                                            Relatora
+
+
+
+
+Documento: 1805521 - Inteiro Teor do Acórdão - Site certificado - DJe: 27/03/2019   Página 1 de 4
+AgInt no AGRAVO EM RECURSO ESPECIAL Nº 1.180.681 - PR (2017/0253894-6)
+
+
+                                                 RELATÓRIO
+
+                  MINISTRA MARIA ISABEL GALLOTTI: Trata-se de agravo interno contra
+decisão que negou provimento a agravo em recurso especial.
+                  A parte agravante manifesta inconformidade com a aplicação das
+Súmulas 5, 7 e 382 do Superior Tribunal de Justiça e das Súmulas 283 e 596 do
+Supremo Tribunal Federal.
+                  Afirma o direito ao alongamento da dívida rural.
+                  Sustenta a ilegalidade da cobrança de juros remuneratórios em patamar
+superior a 12% ao ano.
+                  Queixa-se da cobrança de encargos de mora.
+                  É o relatório.
+
+
+
+
+Documento: 1805521 - Inteiro Teor do Acórdão - Site certificado - DJe: 27/03/2019   Página 2 de 4
+AgInt no AGRAVO EM RECURSO ESPECIAL Nº 1.180.681 - PR (2017/0253894-6)
+
+RELATORA            : MINISTRA MARIA ISABEL GALLOTTI
+AGRAVANTE           : RAFAEL LUDUVICO
+AGRAVANTE           : MARIA APARECIDA NARDO LUDUVICO
+AGRAVANTE           : HERBERT LUDUVICO
+ADVOGADOS           : PÉRICLES LANDGRAF ARAÚJO DE OLIVEIRA - PR018294
+                      HENRIQUE JAMBISKI PINTO DOS SANTOS - PR031694
+                      FAUSTO LUÍS MORAIS DA SILVA - PR036427
+                      MATHEUS CASTANHEIRA COSTA - PR069515
+                      FERNANDA MORIMOTO BREGOLA - PR080422
+AGRAVADO            : BANCO CNH INDUSTRIAL CAPITAL S.A
+ADVOGADOS           : JOÃO LEONELHO GABARDO FILHO E OUTRO(S) - PR016948
+                      CÉSAR AUGUSTO TERRA E OUTRO(S) - PR017556
+                                        EMENTA
+AGRAVO INTERNO. AGRAVO EM RECURSO ESPECIAL. CONTRATO BANCÁRIO.
+EMBARGOS À EXECUÇÃO. LIMITAÇÃO DE JUROS REMUNERATÓRIOS.
+ABUSIVIDADE. AUSÊNCIA. CONFIGURAÇÃO (CARACTERIZAÇÃO) DA MORA.
+ENCARGOS DO PERÍODO DE NORMALIDADE CONTRATUAL. REGULARIDADE.
+PRORROGAÇÃO DE DÍVIDA RURAL. REEXAME DE PROVAS. FALTA DE
+IMPUGNAÇÃO A FUNDAMENTO DO ACÓRDÃO RECORRIDO.
+1. O reconhecimento da validade dos encargos financeiros exigidos no período da
+normalidade contratual (juros remuneratórios e capitalização) implica a caracterização
+da mora. Precedentes.
+2. Não cabe, em recurso especial, reexaminar matéria fático-probatória e a
+interpretação de cláusulas contratuais (Súmulas 5 e 7/STJ).
+3. Inviável o recurso especial que não impugna os fundamentos do acórdão recorrido
+(Súmula 283/STF).
+4. Agravo interno a que se nega provimento.
+
+
+
+                                                      VOTO
+
+                  MINISTRA MARIA ISABEL GALLOTTI (Relatora): Neguei provimento ao
+agravo em recurso especial com base na seguinte motivação:
+
+
+                             Trata-se de agravo contra decisão que negou seguimento a
+                             recurso especial interposto em face de acórdão assim ementado:
+
+
+                             APELAÇÃO CÍVEL - EMBARGOS À EXECUÇÃO - CÉDULA DE
+                             PRODUTO RURAL FINANCEIRA.
+                             RECURSO DE APELAÇÃO 1
+                             - INSTITUIÇÃO FINANCEIRA - PRELIMINARES - AGRAVO RETIDO
+                             NÃO PROVIDO, DIANTE DO RECONHECIMENTO DA APLICAÇÃO,
+
+Documento: 1805521 - Inteiro Teor do Acórdão - Site certificado - DJe: 27/03/2019   Página 3 de 4
+                             AO CASO, DAS NORMAS DO CÓDIGO DE DEFESA DO
+                             CONSUMIDOR - SÚMULA Nº 297, DO STJ - INTERESSE DE AGIR -
+                             RECONHECIMENTO                    -         PRESENTE               O            BINÔMIO
+                             NECESSIDADE/ADEQUAÇÃO                        -         MÉRITO           -        JUROS
+                             REMUNERATÓRIOS - MANTIDOS NOS TERMOS CONTRATADOS -
+                             MODERFROTA - FINANCIAMENTO COM RECURSOS ADVINDOS
+                             DO BNDES, RELATIVOS AO FINAME AGRÍCOLA - JUROS
+                             ADEQUADOS AOS DITAMES DA RESOLUÇÃO Nº 3225/2004 -
+                             TAXA       DE       JUROS       DEFINIDA          PELO          BACEN       -    JUROS
+                             CAPITALIZADOS - CÉDULAS DE CRÉDITO POSSIBILIDADE -
+                             PREVISÃO LEGAL E EXPRESSA PACTUAÇÃO - SÚMULA 93, DO
+                             SUPERIOR TRIBUNAL DE JUSTIÇA - COMISSÃO PERMANÊNCIA -
+                             AFASTAMENTO - COBRANÇA NÃO PERMITIDA NA MODALIDADE
+                             CRÉDITO RURAL - ENCARGOS MORATÓRIOS - MULTA DE 2% -
+                             ARTIGO 52, § 1º DO CÓDIGO DE DEFESA DO CONSUMIDOR -
+                             JUROS MORATÓRIOS DE 1% AO ANO - MORA CONFIGURADA -
+                             AUSENTE QUALQUER ABUSIVIDADE DURANTE O PERÍODO DE
+                             NORMALIDADE                    CONTRATUAL                   -           NECESSÁRIO
+                             PROSSEGUIMENTO DO PLEITO EXECUTÓRIO.
+                             RECURSO DE APELAÇÃO 2
+                             - PARTE AUTORA/EMBARGANTE - PEDIDO DE PRORROGAÇÃO
+                             DA DÍVIDA - IMPUGNAÇÃO GENÉRICA NÃO CONFIGURADA -
+                             AUSÊNCIA DE COMPROVAÇÃO DA RECUSA DO CREDOR EM
+                             PRORROGAR             A     DÍVIDA      E        DO     PREENCHIMENTO              DOS
+                             REQUISITOS ELENCADOS NAS LEIS. 7843/89 E N.º 4829/65 -
+                             IMPOSSIBILIDADE DE DEFERIMENTO - VERBA HONORÁRIA
+                             MANTIDA - REDISTRIBUIÇÃO DO ÔNUS DA SUCUMBÊNCIA -
+                             SENTENÇA REFORMADA.
+                             AGRAVO RETIDO - NÃO PROVIDO RECURSO DE APELAÇÃO 1 -
+                             PARCIALMENTE PROVIDO. RECURSO DE APELAÇÃO 2 - NÃO
+                             PROVIDO.
+
+
+                             No recurso especial, a parte ora agravante alega violação do artigo
+                             13 do Decreto-Lei 167/1967; do artigo 1º do Decreto 22.626/1933;
+                             dos artigos 3º, 14 e 50 da Lei 4.829/1965; do artigo 396 do Código
+                             Civil; e divergência jurisprudencial.
+                             Pretende        o    reconhecimento          do        direito   ao     alongamento
+                             (prorrogação) da dívida rural e o afastamento dos efeitos da mora.
+                             Defende a limitação dos juros remuneratórios.
+                             O    julgado        estadual     indeferiu       o     pedido     de    alongamento
+
+Documento: 1805521 - Inteiro Teor do Acórdão - Site certificado - DJe: 27/03/2019                   Página 4 de 4
+                             (prolongamento) da dívida rural, tendo em vista que não foram
+                             "preenchidos os requisitos necessários para a prorrogação
+                             pleiteada".
+                             A reforma do acórdão recorrido, quanto a esse aspecto, só se faz
+                             possível com reexame da matéria fática da lide, o que inviabiliza o
+                             recurso especial por força da Súmula 7 do Superior Tribunal de
+                             Justiça.
+                             Nesse sentido:
+
+
+                             AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL.
+                             CRÉDITO RURAL. ALONGAMENTO DE DÍVIDA RURAL. AFERIÇÃO
+                             DOS REQUISITOS. SÚMULA 7/STJ. PRECEDENTES. AGRAVO
+                             REGIMENTAL DESPROVIDO.
+                             1.   A modificação          do    entendimento         firmado   nas   instâncias
+                             ordinárias, quanto à ausência dos requisitos que autorizariam o
+                             alongamento da dívida rural, encontra, na hipótese, óbice na
+                             Súmula 7/STJ, por demandar o vedado revolvimento de matéria
+                             fático-probatória.
+                             2. Agravo regimental a que se nega provimento.
+                             (AgRg no AREsp 196.850/SP, Rel. Ministro RAUL ARAÚJO,
+                             QUARTA TURMA, DJe de 23.10.2012)
+
+
+                             PROCESSO CIVIL. RECURSO ESPECIAL. CÉDULA DE CRÉDITO
+                             RURAL. OMISSÃO. NÃO OCORRÊNCIA. SECURITIZAÇÃO DA
+                             DÍVIDA. REQUISITOS. CUMPRIMENTO. DESVIO DE CRÉDITO.
+                             FALTA COMPROVAÇÃO.
+                             1- Constitui direito subjetivo do devedor, desde que atendidos os
+                             requisitos estipulados na Lei n. 9.138/95, o alongamento da dívida
+                             originária de crédito rural.
+                             2-   A verificação dos            elementos ensejadores           do   direito à
+                             securitização e ao alongamento da dívida rural, bem como a
+                             apreciação do desvio do crédito, necessitaria do reexame dos fatos
+                             e provas, soberanamente delineada nas instâncias ordinárias.
+                             Agravo regimental improvido.
+                             (AgRg no REsp 765.122/MT, Rel. Ministro SIDNEI BENETI,
+                             TERCEIRA TURMA, DJe de 16.6.2008)
+
+
+                             PROCESSUAL CIVIL. AGRAVO REGIMENTAL NO AGRAVO DE
+                             INSTRUMENTO. RECURSO ESPECIAL. EXECUÇÃO. CÉDULA
+                             RURAL PIGNORATÍCIA. PLANILHA DE CÁLCULO. SUFICIÊNCIA.
+
+Documento: 1805521 - Inteiro Teor do Acórdão - Site certificado - DJe: 27/03/2019              Página 5 de 4
+                             CERCEAMENTO DE DEFESA. APROFUNDAMENTO DA PERÍCIA.
+                             SECURITIZAÇÃO. PREENCHIMENTO DOS REQUISITOS LEGAIS.
+                             REEXAME DO CONTEÚDO FÁTICO DA DEMANDA. SÚMULA
+                             7-STJ. RENEGOCIAÇÃO DE DÉBITOS DE OUTROS CONTRATOS.
+                             DESVIO DE FINALIDADE. NÃO OCORRÊNCIA.
+                             1. Verificar a necessidade de complementação ou a suficiência do
+                             conteúdo probatório da demanda, caso da suficiência da planilha
+                             de cálculo e da perícia, é questão que exige o reexame dos
+                             mesmos elementos, o que é vedado pelo óbice processual do
+                             enunciado 7 da Súmula desta Corte.
+                             2. Apesar de ser direito do devedor, nos termos da Lei 9.138/95,
+                             para o alongamento das dívidas originárias de crédito rural é
+                             necessário preencher            requisitos legais, que são aferidos pelas
+                             instâncias ordinárias. Incidência do mesmo Verbete sumular.
+                             3. A renegociação de débitos decorrentes de outros contratos de
+                             crédito pode ocorrer por meio de cédulas de crédito rural sem
+                             causar desvio de finalidade dos títulos, que conservam eficácia
+                             executiva.
+                             Precedentes.
+                             4. Agravo regimental a que se nega provimento.
+                             (AgRg no Ag 882.975/SP, Rel. Ministra MARIA ISABEL GALLOTTI,
+                             QUARTA TURMA, DJe de 27.4.2015)
+
+
+                             AGRAVO REGIMENTAL. AGRAVO DE INSTRUMENTO. DIREITO
+                             ECONÔMICO. CRÉDITO RURAL. SECURITIZAÇÃO. DIREITO DO
+                             MUTUÁRIO. REQUISITOS LEGAIS. REEXAME. SÚMULA N. 7-STJ.
+                             NÃO PROVIMENTO.
+                             1. É direito do devedor, nos termos da Lei 9.138/95, o alongamento
+                             das dívidas originárias de crédito rural quando preenchidos os
+                             requisitos legais, os quais devem ser verificados pelas instâncias
+                             ordinárias e cujo reexame encontra o óbice de que trata o
+                             enunciado n. 7, da Súmula do STJ.
+                             2. Agravo regimental não provido.
+                             (Quarta Turma, AgRg no Ag 739.952/RS, minha relatoria, unânime,
+                             DJe de 23.8.2011)
+
+
+                             DIREITO       ECONÔMICO.           CRÉDITO         RURAL.   SECURITIZAÇÃO.
+                             ALONGAMENTO DA DÍVIDA RURAL. DIREITO DO MUTUÁRIO.
+                             I. É direito do devedor, desde que atendidos os requisitos legais, o
+                             alongamento das dívidas originárias de crédito rural.
+
+Documento: 1805521 - Inteiro Teor do Acórdão - Site certificado - DJe: 27/03/2019           Página 6 de 4
+                             II. Verificada na instância de origem o direito à securitização,
+                             afasta-se a exigibilidade do crédito rural, bem como a higidez do
+                             título executivo.
+                             III . Agravo desprovido.
+                             (Quarta Turma, AgRg no AgRg no REsp 788.897/RS, Rel. Ministro
+                             ALDIR PASSARINHO JUNIOR, unânime, DJU de 21.8.2006)
+
+
+                             AGRAVO REGIMENTAL. AGRAVO DE INSTRUMENTO. VIOLAÇÃO
+                             A      RESOLUÇÕES                  DO      BANCO        CENTRAL.        EXAME.
+                             IMPOSSIBILIDADE. SECURITIZAÇÃO. ALONGAMENTO DE DÍVIDA.
+                             REQUISITOS. VERIFICAÇÃO. REEXAME DE PROVAS. SÚMULA
+                             7/STJ.
+                             1. A argüição de contrariedade a Resolução do Banco Central não
+                             enseja a interposição de recurso especial, porque não inserida no
+                             conceito de lei federal. Precedentes.
+                             2.   A verificação           dos   elementos      ensejadores    do   direito    à
+                             securitização e ao alongamento da dívida rural em apreço reclama
+                             nova      incursão      na     seara      fático-probatória,    soberanamente
+                             delineada nas instâncias ordinárias.
+                             3. Agravo regimental desprovido.
+                             (Quarta Turma, AgRg no Ag 621.145/PR, Rel. Ministro FERNANDO
+                             GONÇALVES, unânime, DJe de 10.3.2008)
+
+
+                             Foi afastada no julgamento das apelações a limitação dos juros
+                             remuneratórios, consoante a seguinte fundamentação:
+
+
+                             O Banco apelante aduz a possibilidade de cobrança de juros
+                             remuneratórios de 12,75% ao ano, pois os contratos foram
+                             celebrados nos termos do “Programa de Modernização da Frota de
+                             Tratores Agrícolas e Implementos Associados e Colheitadeiras -
+                             MODERFROTA”,             o    qual      seguiu   os    ditames da     Resolução
+                             3225/2004, do Conselho Monetário Nacional.
+                             Assim, diante da existência de Resolução do BACEN/CMN,
+                             determinado a cobrança de juros remuneratórios de 12,75% ao
+                             ano, argumenta que não há qualquer irregularidade no contrato em
+                             questão.
+                             Assiste razão ao recorrente.
+                             A jurisprudência da Corte Superior é no sentido de reconhecer a
+                             existência de regramento próprio, que confere ao Conselho
+                             Monetário Nacional o dever de fixar os juros a serem aplicados (Lei
+
+Documento: 1805521 - Inteiro Teor do Acórdão - Site certificado - DJe: 27/03/2019             Página 7 de 4
+                             n.º 6.840/80 e Decreto-Lei n.º 413/69).
+                             Nesse sentido, colaciono os seguintes julgados:
+
+
+                             ”AGRAVO REGIMENTAL. AGRAVO EM RECURSO ESPECIAL.
+                             CÉDULA DE CRÉDITO RURAL. AFRONTA A DISPOSITIVO
+                             CONSTITUCIONAL. NÃO CABIMENTO. JUROS MORATÓRIOS.
+                             INOVAÇÃO EM SEDE RECURSAL. DESCABIMENTO. COMISSÃO
+                             DE PERMANÊNCIA. IMPOSSIBILIDADE DE COBRANÇA. JUROS
+                             REMUNERATÓRIOS. LIMITAÇÃO A 12% AO ANO. SÚMULA N.
+                             83/STJ. RECURSO DESPROVIDO. (...) 4. As notas de crédito rural,
+                             comercial e industrial submetem-se a regramento próprio (Lei n.
+                             6.840/1980 e Decreto-Lei n. 413/1969), que confere ao Conselho
+                             Monetário Nacional o dever de fixar os juros a serem praticados.
+                             Havendo omissão desse órgão, adota-se a limitação de 12% ao
+                             ano prevista no Decreto n. 22.626/1933. 5. Agravo regimental
+                             desprovido” (STJ-AgRg no AResp 402594/RS-Terceira Turma-Rel.
+                             Min. João Otávio de Noronha-J.11/02/2014-DJe 17/02/2014).
+
+
+                             Ainda, a legislação especial, que rege sobre os títulos de crédito
+                             rural, Decreto-Lei n.º 167/67, no art. 5º dispõe: ”As importâncias
+                             fornecidas pelo financiador vencerão juros as taxas que o Conselho
+                             Monetário Nacional fixar e serão exigíveis em 30 de junho e 31 de
+                             dezembro ou no vencimento das prestações, se assim pactuado
+                             entre as partes; no vencimento do título e na liquidação, por outra
+                             forma que vier a ser determinada por aquele Conselho, podendo o
+                             financiador, nas datas previstas, capitalizar tais encargos na conta
+                             vinculada a operação”.
+                             Portanto, nas cédulas de crédito rural, industrial ou comercial, os
+                             juros estão limitados a 12% ao ano, desde que não haja prova de
+                             autorização pelo Conselho Monetário Nacional ao credor para que
+                             este possa exceder o limite previsto.
+                             Da análise do contrato (fls. 155/167), depreende-se que os juros
+                             remuneratórios foram fixados em 12,75% (doze vírgula setenta e
+                             cinco por cento) ao ano (0,99% ao mês), sendo 2,95% (dois vírgula
+                             noventa e cinco por cento) de ”spread” de risco.
+                             No entanto a operação de crédito em comento encontra-se
+                             regulada pelas disposições da Resolução nº 3225/2004 do Banco
+                             Central, cujos termos seguem descritos:
+
+
+                             ”1 - As operações do Programa de Modernização da Frota de
+
+Documento: 1805521 - Inteiro Teor do Acórdão - Site certificado - DJe: 27/03/2019   Página 8 de 4
+                             Tratores Agrícolas e Implementos Associados e Colheitadeiras
+                             (Moderfrota), ao amparo de recursos equalizados pelo Tesouro
+                             Nacional (TN) junto ao Banco Nacional de Desenvolvimento
+                             Econômico        e    Social     (BNDES)       e       à   Agência   Especial        de
+                             Financiamento Industrial (Finame), ficam sujeitas às normas gerais
+                             do crédito rural e às seguintes condições especiais: [...] c) limites
+                             de crédito: I - beneficiários com renda agropecuária bruta anual
+                             inferior a R$150.000,00 (cento e cinquenta mil reais): 100% (cem
+                             por cento) do valor dos bens objeto de financiamento; II -
+                             beneficiários com renda agropecuária bruta anual igual ou superior
+                             a R$150.000,00 (cento e cinquenta mil reais): 80% (oitenta por
+                             cento) do valor dos bens objeto de financiamento; d) encargos
+                             financeiros: I - para os beneficiários de que trata o inciso I da alínea
+                             anterior: taxa efetiva de juros de 9,75% a.a. (nove inteiros e setenta
+                             e cinco centésimos por cento ao ano); II - para os beneficiários de
+                             que trata o inciso II da alínea anterior: taxa efetiva de juros de
+                             12,75% a.a. (doze inteiros e setenta e cinco centésimos por cento
+                             ao ano)”
+
+
+                             Segundo a citada disposição, existem dois critérios para a fixação
+                             da taxa de juros: no primeiro caso ela será fixada em 9,75% ao ano,
+                             se o beneficiário possuir renda agropecuária inferior a R$
+                             150.000,00 (cento e cinquenta mil reais); ou, no segundo caso,
+                             será fixada em 12,75% ao ano, no caso de renda anual do mutuário
+                             seja superior a R$ 150.000,00 (cento e cinquenta mil reais).
+                             No presente caso, caberia aos embargantes, ora apelados,
+                             comprovar que sua renda anual seria inferior a R$150.000,00
+                             (cento e cinquenta mil reais).
+                             Contudo, os embargantes limitaram-se a alegar a necessidade de
+                             limitação dos juros em 12% (doze por cento) a.a., sem trazer aos
+                             autos elementos que corroborem com essa afirmação.
+                             Conforme já salientado, os juros fixados no contrato são de 12,75%
+                             ao ano, o que nos leva a crer que no momento da formalização do
+                             pacto     os     autores       comprovaram         deter     renda     superior       a
+                             R$150.000,00 (cento e cinquenta mil reais).
+                             Outrossim, vale esclarecer que os recursos do programa FINAME
+                             são públicos e destinados à implementação da atividade econômica
+                             agrícola.
+                             Nesse toar, decisão do Superior Tribunal de Justiça:
+
+
+Documento: 1805521 - Inteiro Teor do Acórdão - Site certificado - DJe: 27/03/2019                 Página 9 de 4
+                             ”Aos contratos de financiamento com recursos advindos do BNDES,
+                             relativos ao FINAME AGRÍCOLA, para aquisição de máquinas
+                             agrícolas, não se aplicam as regras do crédito rural, que é
+                             normatizado pelo Decreto-Lei nº 167/67.” (STJ, Ag 1265446 - Rel.
+                             Min. Aldir Passarinho Junior, DJE 05/11/2010).
+
+
+                             Em virtude da destinação social e do interesse econômico do país,
+                             os bancos são credenciados e atuam como simples agentes
+                             repassadores dos recursos públicos, cujas cláusulas do contrato
+                             estão previamente definidas pela lei ou regulamento. Vejamos:
+                             (...)
+                             Portanto, resta indisponível para a instituição financeira, a fixação
+                             dos encargos pertinentes às operações de crédito mediante
+                             repasse do BNDES, através do programa FINAME, pois esses
+                             encargos são determinados por legislação específica, obrigando-se
+                             o agente financeiro a cumprir todas as diretrizes relativas ao
+                             contrato em questão.
+                             Assim, se as regras gerais e as respectivas taxas de juros estão
+                             pré-fixadas pelo regulamento - no caso a Resolução do Banco
+                             Central nº 3225, de 5 de agosto de 2004 - desse modo, não é
+                             razoável questionar em face da instituição credenciada a taxa
+                             definida pelo Conselho Monetário Nacional.
+                             Dessarte, obedecidas às regras estabelecidas pelo Banco Central
+                             para concessão do crédito (Resolução 3.225/2004), devem ser
+                             mantidas as taxas de juros fixada nos contratos.
+
+
+                             Diante desse quadro, observo que o acórdão recorrido contém
+                             fundamentos autônomos e suficientes para sua manutenção -
+                             notadamente a existência de norma expedida pela autoridade
+                             monetária (Banco Central do Brasil/Conselho Monetário Nacional),
+                             autorizando a cobrança de juros remuneratórios de 12,75% ao ano
+                             -, os quais não foram impugnados no recurso especial. Desse
+                             modo, incide a Súmula 283 do Supremo Tribunal Federal.
+                             Ademais, a conclusão do Tribunal revisor foi obtida pela análise do
+                             conteúdo fático e contratual dos autos, que se situa fora da esfera
+                             de julgamento do recurso especial, nos termos das Súmulas 5 e 7
+                             do STJ.
+                             Ainda em relação a esse assunto, esclareço que "as disposições do
+                             Decreto 22.626/33 não se aplicam às taxas de juros e aos outros
+                             encargos cobrados nas operações realizadas por instituições
+
+Documento: 1805521 - Inteiro Teor do Acórdão - Site certificado - DJe: 27/03/2019   Página 10 de 4
+                             públicas ou privadas, que integram o Sistema Financeiro Nacional"
+                             (Súmula 596 do STF), panorama que vige desde a revogação da
+                             Lei de Usura em relação às instituições financeiras, pela Lei
+                             4.595/1964.
+                             Esse posicionamento foi confirmado no julgamento do Recurso
+                             Especial 1.061.530/RS, afetado à Segunda Seção do STJ de
+                             acordo com o procedimento da Lei dos Recursos Repetitivos (Lei
+                             11.672/08), sob a relatoria da Ministra Nancy Andrighi.
+                             Adiciono que, não obstante aplicável a Lei 8.078/1990, a Segunda
+                             Seção do STJ (REsp 407.097/RS, Rel. Ministro Antônio de Pádua
+                             Ribeiro, DJU 29.9.2003) firmou o entendimento de que a cláusula
+                             referente à taxa de juros só pode ser alterada se reconhecida sua
+                             abusividade em cada caso concreto, mediante dilação probatória
+                             específica, não tendo influência para tal propósito a estabilidade
+                             econômica do período nem o percentual de 12% ao ano, já que
+                             sequer a taxa média de mercado, que por si só não se considera
+                             potestativa, é excessiva para efeitos de validade do contrato. Nesse
+                             sentido a Súmula 382 do STJ.
+                             Por fim, a jurisprudência do STJ orienta que a cobrança do crédito
+                             com acréscimos indevidos, no período de normalidade contratual,
+                             não tem o condão de constituir o devedor em mora, porque
+                             dificultado o pagamento, causando a impontualidade da qual ainda
+                             se beneficiaria com a aplicação da cláusula penal (EREsp
+                             163.884/RS, Rel. p/ acórdão Ministro Ruy Rosado de Aguiar, DJU
+                             24.9.2001; Resp repetitivo 1.061.530/RS, Rel. Ministra Nancy
+                             Andrighi, DJe 10.3.2009).
+                             No caso, o acórdão estadual registra que "não ocorreu abusividade
+                             no período da normalidade", não havendo motivo para afastar os
+                             consectários da mora.
+                             Em face do exposto, nego provimento ao agravo.
+
+
+                  Esses motivos não merecem reforma, pois estão, a meu ver, adequados
+à realidade do caso concreto e em harmonia com a orientação do Superior Tribunal de
+Justiça quanto à matéria em debate nos autos.
+              No que tange aos juros remuneratórios, consta do acórdão recorrido que
+a taxa praticada pela instituição financeira é prevista em legislação específica para a
+operação de crédito em debate nos autos. O colegiado também salientou que a parte
+executada não comprovou que, no momento da celebração dos contratos, possuía
+renda anual inferior a R$ 150.000,00 (centro e cinquenta mil reais). Tais conclusões só
+
+Documento: 1805521 - Inteiro Teor do Acórdão - Site certificado - DJe: 27/03/2019   Página 11 de 4
+poderiam ser afastadas mediante reexame de provas e interpretação de cláusulas
+contratuais, providência inviável em recurso especial.
+              Portanto, em relação ao tema, ratifico a aplicação das Súmulas 5 e 7 do
+STJ.
+              No que diz respeito à Súmula 283 do Supremo Tribunal Federal, a decisão
+agravada é, a meu ver, irrepreensível. O acórdão recorrido, ao construir sua conclusão,
+considerou "a existência de norma expedida pela autoridade monetária (Banco Central
+do    Brasil/Conselho          Monetário       Nacional),       autorizando         a   cobrança   de    juros
+remuneratórios de 12,75% ao ano". Esse fundamento, reafirmo, permaneceu sem
+ataque no recurso especial. E o presente agravo interno, embora sustente o contrário,
+não demonstrou trecho do recurso especial em que o fundamento aludido foi clara,
+inequívoca e especificamente contestado.
+                  Também confirmo que incide o óbice da Súmula 7 do STJ quanto à
+pretensão de alongamento da dívida rural. Ainda que admissível a comprovação, em
+embargos à execução, dos requisitos para a prorrogação pleiteada, o acórdão recorrido
+é claro em atestar que os requisitos não foram demonstrados, compreensão que não é
+possível rever sem reexame de provas.
+                  Por fim, fiz ver na decisão agravada que a Justiça estadual verificou que
+não houve cobrança de encargos indevidos no período de normalidade contratual, em
+especial de juros remuneratórios abusivos. Nessa situação, a incidência dos efeitos da
+mora do devedor é inafastável, como tem orientado a jurisprudência do STJ.
+                  Em face do exposto, nego provimento ao agravo interno.
+                  É como voto.
+
+
+
+
+Documento: 1805521 - Inteiro Teor do Acórdão - Site certificado - DJe: 27/03/2019             Página 12 de 4
+                                     CERTIDÃO DE JULGAMENTO
+                                          QUARTA TURMA
+
+                                                                                            AgInt no
+Número Registro: 2017/0253894-6                                                     AREsp 1.180.681 /
+                                                                                                  PR
+
+
+Números Origem: 00007208620128160175 10866220118160175 15096014 1509601401 1509601402
+                   720862012
+
+PAUTA: 21/03/2019                                                                   JULGADO: 21/03/2019
+
+Relatora
+Exma. Sra. Ministra MARIA ISABEL GALLOTTI
+Presidente da Sessão
+Exmo. Sr. Ministro ANTONIO CARLOS FERREIRA
+Subprocuradora-Geral da República
+Exma. Sra. Dra. ELIANE DE ALBUQUERQUE OLIVEIRA RECENA
+Secretária
+Dra. TERESA HELENA DA ROCHA BASEVI
+
+                                                 AUTUAÇÃO
+AGRAVANTE                : RAFAEL LUDUVICO
+AGRAVANTE                : MARIA APARECIDA NARDO LUDUVICO
+AGRAVANTE                : HERBERT LUDUVICO
+ADVOGADOS                : PÉRICLES LANDGRAF ARAÚJO DE OLIVEIRA - PR018294
+                           HENRIQUE JAMBISKI PINTO DOS SANTOS - PR031694
+                           FAUSTO LUÍS MORAIS DA SILVA - PR036427
+                           MATHEUS CASTANHEIRA COSTA - PR069515
+                           FERNANDA MORIMOTO BREGOLA - PR080422
+AGRAVADO                 : BANCO CNH INDUSTRIAL CAPITAL S.A
+ADVOGADOS                : JOÃO LEONELHO GABARDO FILHO E OUTRO(S) - PR016948
+                           CÉSAR AUGUSTO TERRA E OUTRO(S) - PR017556
+
+ASSUNTO: DIREITO CIVIL - Obrigações - Espécies de Títulos de Crédito - Cédula de Produto Rural
+
+                                            AGRAVO INTERNO
+AGRAVANTE                : RAFAEL LUDUVICO
+AGRAVANTE                : MARIA APARECIDA NARDO LUDUVICO
+AGRAVANTE                : HERBERT LUDUVICO
+ADVOGADOS                : PÉRICLES LANDGRAF ARAÚJO DE OLIVEIRA - PR018294
+                           HENRIQUE JAMBISKI PINTO DOS SANTOS - PR031694
+                           FAUSTO LUÍS MORAIS DA SILVA - PR036427
+                           MATHEUS CASTANHEIRA COSTA - PR069515
+                           FERNANDA MORIMOTO BREGOLA - PR080422
+AGRAVADO                 : BANCO CNH INDUSTRIAL CAPITAL S.A
+ADVOGADOS                : JOÃO LEONELHO GABARDO FILHO E OUTRO(S) - PR016948
+                           CÉSAR AUGUSTO TERRA E OUTRO(S) - PR017556
+
+
+Documento: 1805521 - Inteiro Teor do Acórdão - Site certificado - DJe: 27/03/2019       Página 13 de 4
+                                                 CERTIDÃO
+         Certifico que a egrégia QUARTA TURMA, ao apreciar o processo em epígrafe na sessão
+realizada nesta data, proferiu a seguinte decisão:
+         A Quarta Turma, por unanimidade, negou provimento ao agravo interno, nos termos do
+voto da Sra. Ministra Relatora.
+         Os Srs. Ministros Antonio Carlos Ferreira (Presidente), Marco Buzzi e Raul Araújo
+votaram com a Sra. Ministra Relatora.
+         Ausente, justificadamente, o Sr. Ministro Luis Felipe Salomão.
+
+
+
+
+Documento: 1805521 - Inteiro Teor do Acórdão - Site certificado - DJe: 27/03/2019   Página 14 de 4
