@@ -1,0 +1,489 @@
+# Inteiro teor — STJ — AgInt no AREsp 1603875
+
+- doc_id_jusratio: stj-acordao-1251091
+- fonte: https://api.jusratio.com.br/v1/docs/stj-acordao-1251091/inteiro-teor
+- rota: api
+- captura: 2026-12-23T19:01:29
+
+---
+
+AgInt no AGRAVO EM RECURSO ESPECIAL Nº 1603875 - SP (2019/0311278-5)
+
+                RELATOR                        : MINISTRO BENEDITO GONÇALVES
+                AGRAVANTE                      : COMPANHIA PAULISTA DE FORÇA E LUZ
+                ADVOGADOS                      : LUIZ GUSTAVO ANTÔNIO SILVA BICHARA E OUTRO(S) -
+                                                 RJ112310
+                                                 LUCIANO BURTI MALDONADO - SP226171
+                                                 MARCO FAVINI - SP253373
+                                                 EDIMARA IANSEN WIECZOREK - SP193216
+                AGRAVADO                       : MUNICÍPIO DE MIRASSOL
+                ADVOGADO                       : EDUARDO STEFAN CLEMENTE - SP232607
+
+
+                                                                            EMENTA
+
+                                PROCESSUAL CIVIL E TRIBUTÁRIO. AGRAVO INTERNO NO AGRAVO
+                                EM RECURSO ESPECIAL. SUBSTITUIÇÃO DA PENHORA EM DIREITO
+                                POR SEGURO-GARANTIA. PRINCÍPIO DA MENOR ONEROSIDADE.
+                                SITUAÇÃO          EXCEPCIONAL            NÃO       DEMONSTRADA.        REVISÃO.
+                                NECESSIDADE DE REVISÃO DE MATÉRIA FÁTICA. SÚMULA 7/STJ.
+                                PENHORA EM DINHEIRO. PREFERÊNCIA SOBRE OUTROS ATIVOS.
+                                SUBSTITUIÇÃO. PREVALÊNCIA DO PRINCÍPIO DA SATISFAÇÃO DO
+                                CREDOR. NECESSIDADE DE ANUÊNCIA DA FAZENDA PÚBLICA.
+                                PRECEDENTES. SÚMULA 83/STJ.
+                                1. A jurisprudência do STJ é firme no sentido de que, uma vez realizada a penhora
+                                em dinheiro, a sua substituição é admitida excepcionalmente, quando cabalmente
+                                justificada a necessidade da aplicação do princípio da menor onerosidade, tendo em
+                                vista a prevalência do princípio da satisfação do credor. Precedentes.
+                                2. No caso, a Corte de origem consignou de forma expressa a ausência de
+                                demonstração de situação excepcional para a aplicação do princípio da menor
+                                onerosidade. Assim, inviável de revisão a conclusão firmada, sem o reexame da
+                                matéria fática dos autos, atividade essa que, no âmbito do recurso especial, sofre o
+                                óbice da Súmula 7/STJ. Precedentes.
+                                3. A jurisprudência da Primeira Seção desta Corte Superior é no sentido de que
+                                fiança e seguro-garantia, ainda que sejam garantias equivalentes, não possuem o
+                                mesmo status da penhora em dinheiro, de modo que a sua substituição requer a
+                                anuência expressa da Fazenda Pública. Precedentes. Aplicação da Súmula 83/STJ.
+                                4. Agravo interno não provido.
+
+                                                                           ACÓRDÃO
+
+                           Vistos e relatados estes autos em que são partes as acima indicadas, acordam os
+                Ministros da PRIMEIRA TURMA do Superior Tribunal de Justiça, por unanimidade, negar
+                provimento ao recurso, nos termos do voto do Sr. Ministro Relator.
+                           Os Srs. Ministros Sérgio Kukina, Regina Helena Costa, Gurgel de Faria e Manoel
+                Erhardt (Desembargador convocado do TRF-5ª Região) votaram com o Sr. Ministro Relator.
+                           Presidiu o julgamento o Sr. Ministro Benedito Gonçalves.
+
+
+
+Documento eletrônico VDA29266289 assinado eletronicamente nos termos do Art.1º §2º inciso III da Lei 11.419/2006
+Signatário(a): BENEDITO GONÇALVES Assinado em: 15/06/2021 17:20:35
+Código de Controle do Documento: d627f49e-6a33-4a98-9124-e0915a2a98fe
+                                 Brasília, 14 de junho de 2021.
+
+                                                                Ministro Benedito Gonçalves
+                                                                          Relator
+
+
+
+
+Documento eletrônico VDA29266289 assinado eletronicamente nos termos do Art.1º §2º inciso III da Lei 11.419/2006
+Signatário(a): BENEDITO GONÇALVES Assinado em: 15/06/2021 17:20:35
+Código de Controle do Documento: d627f49e-6a33-4a98-9124-e0915a2a98fe
+                      AgInt no AGRAVO EM RECURSO ESPECIAL Nº 1603875 - SP (2019/0311278-5)
+
+                RELATOR                        : MINISTRO BENEDITO GONÇALVES
+                AGRAVANTE                      : COMPANHIA PAULISTA DE FORÇA E LUZ
+                ADVOGADOS                      : LUIZ GUSTAVO ANTÔNIO SILVA BICHARA E OUTRO(S) -
+                                                 RJ112310
+                                                 LUCIANO BURTI MALDONADO - SP226171
+                                                 MARCO FAVINI - SP253373
+                                                 EDIMARA IANSEN WIECZOREK - SP193216
+                AGRAVADO                       : MUNICÍPIO DE MIRASSOL
+                ADVOGADO                       : EDUARDO STEFAN CLEMENTE - SP232607
+
+
+                                                                            EMENTA
+
+                                PROCESSUAL CIVIL E TRIBUTÁRIO. AGRAVO INTERNO NO AGRAVO
+                                EM RECURSO ESPECIAL. SUBSTITUIÇÃO DA PENHORA EM DIREITO
+                                POR SEGURO-GARANTIA. PRINCÍPIO DA MENOR ONEROSIDADE.
+                                SITUAÇÃO          EXCEPCIONAL            NÃO       DEMONSTRADA.        REVISÃO.
+                                NECESSIDADE DE REVISÃO DE MATÉRIA FÁTICA. SÚMULA 7/STJ.
+                                PENHORA EM DINHEIRO. PREFERÊNCIA SOBRE OUTROS ATIVOS.
+                                SUBSTITUIÇÃO. PREVALÊNCIA DO PRINCÍPIO DA SATISFAÇÃO DO
+                                CREDOR. NECESSIDADE DE ANUÊNCIA DA FAZENDA PÚBLICA.
+                                PRECEDENTES. SÚMULA 83/STJ.
+                                1. A jurisprudência do STJ é firme no sentido de que, uma vez realizada a penhora
+                                em dinheiro, a sua substituição é admitida excepcionalmente, quando cabalmente
+                                justificada a necessidade da aplicação do princípio da menor onerosidade, tendo em
+                                vista a prevalência do princípio da satisfação do credor. Precedentes.
+                                2. No caso, a Corte de origem consignou de forma expressa a ausência de
+                                demonstração de situação excepcional para a aplicação do princípio da menor
+                                onerosidade. Assim, inviável de revisão a conclusão firmada, sem o reexame da
+                                matéria fática dos autos, atividade essa que, no âmbito do recurso especial, sofre o
+                                óbice da Súmula 7/STJ. Precedentes.
+                                3. A jurisprudência da Primeira Seção desta Corte Superior é no sentido de que
+                                fiança e seguro-garantia, ainda que sejam garantias equivalentes, não possuem o
+                                mesmo status da penhora em dinheiro, de modo que a sua substituição requer a
+                                anuência expressa da Fazenda Pública. Precedentes. Aplicação da Súmula 83/STJ.
+                                4. Agravo interno não provido.
+
+                                                                         RELATÓRIO
+
+                            O SENHOR MINISTRO BENEDITO GONÇALVES (RELATOR): Trata-se de
+                agravo interno interposto contra decisão, assim ementada (fl. 697):
+
+                                         PROCESSUAL CIVIL E TRIBUTÁRIO. AGRAVO EM RECURSO ESPECIAL.
+                                         SUBSTITUIÇÃO DA PENHORA EM DIREITO POR SEGURO-GARANTIA.
+                                         PRINCÍPIO DA MENOR ONEROSIDADE. SITUAÇÃO EXCEPCIONAL NÃO
+                                         DEMONSTRADA. REVISÃO. NECESSIDADE DE REVISÃO DE MATÉRIA
+
+
+Documento eletrônico VDA29068784 assinado eletronicamente nos termos do Art.1º §2º inciso III da Lei 11.419/2006
+Signatário(a): MINISTRO Benedito Gonçalves Assinado em: 27/05/2021 16:55:29
+Código de Controle do Documento: 7978b8fa-0691-40a1-aef7-a10820949142
+                                         FÁTICA. SÚMULA 7/STJ. PENHORA EM DINHEIRO. PREFERÊNCIA SOBRE
+                                         OUTROS ATIVOS. SUBSTITUIÇÃO. NECESSIDADE DE ANUÊNCIA DA
+                                         FAZENDA PÚBLICA. PRECEDENTES. SÚMULA 83/STJ. DISSÍDIO
+                                         JURISPRUDENCIAL PREJUDICADO. AGRAVO CONHECIDO PARA
+                                         CONHECER PARCIALMENTE DO RECURSO ESPECIAL E, NESSA
+                                         EXTENSÃO, NEGAR-LHE PROVIMENTO.
+
+
+                            A agravante sustenta a inaplicabilidade dos óbices sumulares, argumentando a
+                existência de julgados nesta Corte Superior admitindo a substituição da garantia, conforme o
+                princípio da menor onerosidade, e que a matéria não enseja a verificação de suposta situação
+                fática excepcional ensejadora da substituição, porquanto ao executado é garantida a prerrogativa
+                de substituir, em qualquer fase do processo, a penhora de dinheiro por seguro-garantia.
+
+                            Sem impugnação (fl. 759).
+
+                É o relatório
+
+                                                                               VOTO
+
+                            O      SENHOR             MINISTRO              BENEDITO               GONÇALVES       (RELATOR):   O
+                inconformismo não alcança êxito.
+
+                            A jurisprudência do STJ consigna que, uma vez realizada a penhora em dinheiro, a sua
+                substituição é admitida excepcionalmente, quando cabalmente justificada a necessidade da
+                aplicação do princípio da menor onerosidade, tendo em vista, especialmente, o princípio da
+                satisfação do credor.
+
+                            Confira-se a intelecção dos seguintes precedentes, na parte que interessa:
+
+                                         PROCESSUAL CIVIL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO
+                                         ESPECIAL. PENHORA ELETRÔNICA. SUBSTITUIÇÃO POR SEGURO
+                                         GARANTIA. MENOR ONEROSIDADE. APLICAÇÃO. DESCABIMENTO.
+                                         [...]
+                                         2. Somente em casos excepcionais, quando cabalmente justificada e comprovada a
+                                         necessidade de aplicação do princípio da menor onerosidade (CPC/1973, art 620),
+                                         admite-se a substituição da penhora de dinheiro por fiança bancária ou seguro garantia
+                                         judicial. Precedentes.
+                                         3. Hipótese em que a falta de demonstração do efetivo prejuízo que a penhora
+                                         eletrônica poderia ocasionar às atividades da agravante, aliada à sua notória
+                                         capacidade econômica, não justifica a substituição pretendida, devendo manter-se a
+                                         decisão agravada, que salientou também a inviabilidade de incursão no contexto
+                                         fático-probatório dos autos para dissentir do acórdão recorrido.
+                                         4. Agravo regimental desprovido.
+                                         (AgRg no AREsp 726.208/RR, Rel. Ministro GURGEL DE FARIA, PRIMEIRA
+                                         TURMA, julgado em 17/5/2016, DJe 10/06/2016)
+
+                                         TRIBUTÁRIO. AGRAVO INTERNO NO AGRAVO EM RECURSO ESPECIAL.
+                                         EXECUÇÃO FISCAL. PENHORA EM DINHEIRO. SUBSTITUIÇÃO. SEGURO
+                                         GARANTIA. IMPOSSIBILIDADE.
+                                         1. A jurisprudência do Superior Tribunal de Justiça possui o entendimento no sentido
+                                         da impossibilidade de substituição do depósito em dinheiro por seguro garantia sem o
+                                         aval da Fazenda Pública, admitindo-se, excepcionalmente, tal substituição quando
+                                         comprovada a necessidade de aplicação do disposto no art. 620 do CPC (princípio da
+                                         menor onerosidade), o que não ficou demonstrado no caso concreto.
+
+
+Documento eletrônico VDA29068784 assinado eletronicamente nos termos do Art.1º §2º inciso III da Lei 11.419/2006
+Signatário(a): MINISTRO Benedito Gonçalves Assinado em: 27/05/2021 16:55:29
+Código de Controle do Documento: 7978b8fa-0691-40a1-aef7-a10820949142
+                                         2. Agravo interno a que se nega provimento.
+                                         (AgInt no AREsp 1.448.340/SP, Rel. Ministro OG FERNANDES, SEGUNDA
+                                         TURMA, julgado em 17/9/2019, DJe 209/2019)
+
+                                         PROCESSUAL CIVIL. EXECUÇÃO FISCAL. NOMEAÇÃO DE BENS À
+                                         PENHORA. CARTA FIANÇA. DIREITO DE RECUSA DA FAZENDA PÚBLICA.
+                                         ORDEM LEGAL.
+                                         [...]
+                                         6. Nos EREsp 1.077.039/RJ ficou registrado que a substituição da penhora de dinheiro
+                                         por qualquer outro bem só pode ser feita a pedido da Fazenda Pública, ou, se por
+                                         iniciativa do devedor, apenas quando este demonstrar, com provas concretas,
+                                         devidamente apreciadas pelo juízo competente, a sua necessidade imperiosa, isto é,
+                                         para afastar a ocorrência de dano desproporcional.
+                                         [...]
+                                         14. Dito de outro modo, a garantia da Execução Fiscal por fiança bancária ou seguro-
+                                         garantia não pode ser feita exclusivamente por conveniência do devedor, quando a
+                                         Fazenda Pública recusar em detrimento do dinheiro o que só pode ser admitido se a
+                                         parte devedora, concreta e especificamente, demonstrar a necessidade de aplicação do
+                                         princípio da menor onerosidade.
+                                         15. Agravo em Recurso Especial conhecido para dar provimento ao Recurso Especial,
+                                         nos termos da fundamentação supra.
+                                         (AREsp 1.547.429/SP, Rel. Ministro HERMAN BENJAMIN, SEGUNDA TURMA,
+                                         julgado em 17/12/2019, DJe 25/5/2020)
+
+                                         PROCESSUAL CIVIL. AGRAVO INTERNO NO AGRAVO EM RECURSO
+                                         ESPECIAL. [...] PRETENSÃO DE SUBSTITUIÇÃO DA PENHORA DE
+                                         DINHEIRO POR SEGURO. INDEFERIMENTO. [...]
+                                         [...]
+                                         5. "Nos termos da jurisprudência desta Corte, 'uma vez realizada a penhora em
+                                         dinheiro, não cabe a sua substituição por seguro garantia ou fiança bancária tendo em
+                                         vista, especialmente, o princípio da satisfação do credor'" (AgInt no AREsp
+                                         932.499/SP, Rel. Ministra Assusete Magalhães, Segunda Turma, julgado em
+                                         19/04/2018, DJe 26/04/2018).
+                                         [...]
+                                         (AgInt no AREsp 1.160.491/SP, Rel. Ministro MAURO CAMPBELL MARQUES,
+                                         SEGUNDA TURMA, julgado em 23/10/2018, DJe 31/10/2018)
+
+
+                            Na espécie dos autos, a Corte de origem consignou de forma expressa a ausência de
+                demonstração de situação excepcional para a aplicação do princípio da menor onerosidade, no
+                caso. Assim, inviável de revisão a conclusão firmada, sem o reexame da matéria fática dos autos,
+                atividade essa que, no âmbito do recurso especial, sofre o óbice da Súmula 7/STJ.
+
+                            A propósito:
+
+                                         PROCESSUAL CIVIL. AGRAVO INTERNO SUBMETIDO AO ENUNCIADO
+                                         ADMINISTRATIVO 3/STJ. CUMPRIMENTO DE SENTENÇA. PEDIDO DE
+                                         SUBSTITUIÇÃO DA PENHORA.
+                                         [...]
+                                         2. O Tribunal de origem assentou a não configuração de situação excepcional que
+                                         autorize a substituição da penhora em dinheiro por fiança bancária ou seguro garantia.
+                                         Nessas circunstâncias, o acolhimento das alegações em sentido contrário da recorrente
+                                         esbarra no óbice da Súmula 7/STJ.
+                                         3. Agravo interno não provido.
+                                         (AgInt no AREsp 1.022.114/SP, Rel. Ministro MAURO CAMPBELL MARQUES,
+                                         SEGUNDA TURMA, julgado em 15/8/2017, DJe 21/8/2017)
+
+                                         TRIBUTÁRIO. AGRAVO INTERNO NO AGRAVO EM RECURSO ESPECIAL.
+                                         [...] PENHORA SOBRE NUMERÁRIO, VIA BACENJUD. SUBSTITUIÇÃO POR
+                                         SEGURO-GARANTIA. DESCABIMENTO. VIOLAÇÃO AO PRINCÍPIO DA
+
+
+Documento eletrônico VDA29068784 assinado eletronicamente nos termos do Art.1º §2º inciso III da Lei 11.419/2006
+Signatário(a): MINISTRO Benedito Gonçalves Assinado em: 27/05/2021 16:55:29
+Código de Controle do Documento: 7978b8fa-0691-40a1-aef7-a10820949142
+                                         MENOR ONEROSIDADE. REEXAME DE PROVAS. SÚMULA 7/STJ. [...]
+                                         [...]
+                                         IV. Nos termos da jurisprudência desta Corte, "uma vez realizada a penhora em
+                                         dinheiro, não cabe a sua substituição por seguro garantia ou fiança bancária tendo em
+                                         vista, especialmente, o princípio da satisfação do credor" (STJ, AgRg no REsp
+                                         1.391.082/SE, Rel. Ministro SIDNEI BENETI, TERCEIRA TURMA, DJe de
+                                         08/10/2013). No mesmo sentido: STJ, AgInt no REsp 1.350.922/PB, Rel. Ministro
+                                         ANTONIO CARLOS FERREIRA, QUARTA TURMA, DJe de 13/12/2017; AgInt no
+                                         AREsp 1.066.079/MG, Rel. Ministro MARCO AURÉLIO BELLIZZE, TERCEIRA
+                                         TURMA, DJe de 17/08/2017; AgRg no AREsp 841.658/SC, Rel. Ministro LUIS
+                                         FELIPE SALOMÃO, QUARTA TURMA, DJe de 15/03/2016.
+                                         V. O Tribunal de origem manteve a decisão que indeferira pedido de substituição da
+                                         penhora em dinheiro por seguro-garantia, argumentando que o fazia em face das
+                                         circunstâncias do caso concreto e da capacidade econômica do executado, que
+                                         comporta a constrição judicial sobre ativos financeiros, sem manifesto prejuízo para as
+                                         atividades da empresa, a atrair a observância do princípio da menor onerosidade. A
+                                         revisão desse entendimento demandaria reexame de provas, o que, efetivamente,
+                                         encontra óbice na Súmulas 7/STJ.
+                                         VI. Agravo interno parcialmente conhecido, e, nessa parte, improvido.
+                                         (AgInt no AREsp 932.499/SP, Rel. Ministra ASSUSETE MAGALHÃES,
+                                         SEGUNDA TURMA, julgado em 19/4/2018, DJe 26/4/2018)
+
+
+                            Por segundo, esclareça-se o entendimento firmado pela Primeira Seção desta Corte
+                Superior no sentido de que fiança e seguro-garantia, ainda que sejam garantias equivalentes, não
+                possuem o mesmo status da penhora em dinheiro, e que, uma vez garantido o juízo, a sua
+                substituição requer a anuência expressa da Fazenda Pública, o que não ocorreu no presente caso.
+
+                            Confira-se:
+
+                                         PROCESSUAL CIVIL. [...] EXECUÇÃO FISCAL. SUBSTITUIÇÃO DA
+                                         PENHORA DE DINHEIRO POR FIANÇA BANCÁRIA. IMPOSSIBILIDADE.
+                                         ARTS. 9º, §§ 3º, e 4º, e 15, I, DA LEI 6.830/1980.
+                                         [...]
+                                         2. "O fato de o art. 15, I, da LEF prever a possibilidade de substituição da penhora por
+                                         depósito ou fiança bancária significa apenas que o bem constrito é passível de
+                                         substituição por um ou por outro. Não se pode, a partir da redação do mencionado
+                                         dispositivo legal, afirmar genericamente que o dinheiro e a fiança bancária
+                                         apresentam o mesmo status. [...] regra geral, quando o juízo estiver garantido por
+                                         meio de depósito em dinheiro, ou ocorrer penhora sobre ele, inexiste direito
+                                         subjetivo de obter, sem anuência da Fazenda Pública, a sua substituição por
+                                         fiança bancária" (EREsp 1077039 / RJ, Primeira Seção, Rel. Min. Mauro Campbell
+                                         Marques, Rel. p/acórdão Min. Herman Benjamin, julgado em 09.02.2011).
+                                         3. Recurso especial parcialmente provido.
+                                         (REsp 1.401.132/PE, Rel. Ministro MAURO CAMPBELL MARQUES, SEGUNDA
+                                         TURMA, julgado em 5/11/2013, DJe 12/11/2013)
+
+                            Também pertinentes ao seguro-garantia, citem-se, ainda:
+
+                                         TRIBUTÁRIO E PROCESSUAL CIVIL. EXECUÇÃO FISCAL. SUBSTITUIÇÃO
+                                         DA FIANÇA BANCÁRIA POR SEGURO-GARANTIA . POSSIBILIDADE.
+                                         ANUÊNCIA DA FAZENDA PÚBLICA. NECESSIDADE.
+                                         [...]
+                                         2. O acórdão recorrido está consonância com a jurisprudência do STJ no sentido de
+                                         que, em regra, não há vedação para substituir fiança por seguro-garantia (caso
+                                         dos autos), pois as garantias são equivalentes, o que não ocorreria na hipótese de
+                                         substituição de dinheiro depositado judicialmente por fiança ou seguro-garantia,
+                                         caso em que a substituição, em regra, seria inadmissível em razão do
+                                         entendimento da Primeira Seção nos EREsp 1.077.039/RJ.
+                                         3. Recurso Especial não provido.
+
+
+Documento eletrônico VDA29068784 assinado eletronicamente nos termos do Art.1º §2º inciso III da Lei 11.419/2006
+Signatário(a): MINISTRO Benedito Gonçalves Assinado em: 27/05/2021 16:55:29
+Código de Controle do Documento: 7978b8fa-0691-40a1-aef7-a10820949142
+                                         (REsp 1.797.685/SP, Rel. Ministro HERMAN BENJAMIN, SEGUNDA TURMA,
+                                         julgado em 21/3/2019, DJe 22/4/2019)
+
+                                         PROCESSUAL CIVIL. EXECUÇÃO FISCAL. NOMEAÇÃO DE BENS À
+                                         PENHORA. CARTA FIANÇA. DIREITO DE RECUSA DA FAZENDA PÚBLICA.
+                                         ORDEM LEGAL.
+                                         1. O acórdão recorrido consignou: "O recurso não merece provimento, pois, por força
+                                         da alteração do art. 9º, inc. II, da Lei de Execuções Fiscais, conferida pela Lei nº
+                                         13.043/2014, passou-se a admitir o oferecimento da carta fiança ou seguro garantia à
+                                         execução fiscal. Isto porque, como as normas processuais são de caráter geral, a sua
+                                         aplicação é subsidiária quando não houver previsão específica na Constituição
+                                         Federal, no Código Tributário Nacional ou na legislação fiscal regulamentadora.
+                                         Assim, prevalece o artigo 9º, inciso II, da Lei nº 6.830/80, alterado pela Lei nº
+                                         13.043/14, que possibilita ao executado oferecer carta fiança em valor correspondente
+                                         ao montante do débito, com os acréscimos legais, a título de garantia do Juízo, ficando
+                                         descartada a aplicação dos artigos do art. 835 e 848, do CPC, até porque, cuida-se de
+                                         garantia originária e não de substituição, consoante a jurisprudência do STJ: (...)
+                                         Assim, injustificada a recusa da Municipalidade pautada na inobservância da ordem
+                                         contida no art. 11, da LEF, e na ausência de demonstração de inviabilidade da
+                                         realização do depósito em dinheiro por parte da executada, já que a execução também
+                                         deve observar o princípio da menor onerosidade (CPC, art. 805)" (fls. 114, e-STJ).
+                                         2. A irresignação merece prosperar.
+                                         3. A situação não é sobre substituição, e sim oferecimento em garantia logo após a
+                                         citação do devedor, mas a solução deve ser idêntica.
+                                         4. Segundo definido pela Primeira Seção do STJ, em julgamento submetido ao rito do
+                                         art. 543-C do CPC/1973, é possível rejeitar pedido de substituição da penhora quando
+                                         descumprida a ordem legal dos bens penhoráveis estatuída no art. 11 da LEF, além de
+                                         nos arts. 655 e 656 do CPC, mediante a recusa justificada da exequente (REsp
+                                         1.090.898/SP, Rel. Ministro Castro Meira, Primeira Seção, DJe 31/8/2009).
+                                         5. Por outro lado, encontra-se assentado o entendimento de que a fiança bancária
+                                         não possui o mesmo status que o depósito em dinheiro. Precedentes: AGRG NOS
+                                         EARESP 415.120/PR, REL. MINISTRO NAPOLEÃO NUNES MAIA FILHO,
+                                         PRIMEIRA SEÇÃO, DJe 27/5/2015; AGRG NO RESP 1.543.108/SP, REL.
+                                         MINISTRO HUMBERTO MARTINS, SEGUNDA TURMA, DJe 23/9/2015; e RESP
+                                         1.401.132/PE, REL. MINISTRO MAURO CAMPBELL MARQUES, SEGUNDA
+                                         TURMA, DJe 12/11/2013.
+                                         6. Nos EREsp 1.077.039/RJ ficou registrado que a substituição da penhora de
+                                         dinheiro por qualquer outro bem só pode ser feita a pedido da Fazenda Pública,
+                                         ou, se por iniciativa do devedor, apenas quando este demonstrar, com provas
+                                         concretas, devidamente apreciadas pelo juízo competente, a sua necessidade
+                                         imperiosa, isto é, para afastar a ocorrência de dano desproporcional.
+                                         7. É correto afirmar que o legislador estabeleceu a possibilidade de garantia da
+                                         Execução Fiscal por quatro modos distintos: a) depósito em dinheiro, b) oferecimento
+                                         de fiança bancária ou seguro-garantia, c) nomeação de bens próprios à penhora, e d)
+                                         indicação de bens de terceiros, aceitos pela Fazenda Pública. Note-se que, também na
+                                         redação do art. 9º, a primeira modalidade de garantia é justamente o depósito em
+                                         dinheiro. Tal situação encontra justificativa plenamente razoável, à luz do art. 20º da
+                                         LINDB e do princípio segundo o qual a execução se faz no interesse do credor, no
+                                         sentido de que o processo deve propiciar ao titular de uma pretensão assistida
+                                         pelo ordenamento jurídico, preferencialmente, a respectiva satisfação pelo modo
+                                         idêntico ao que a obrigação seria naturalmente cumprida e, como se sabe, o meio
+                                         ordinário de quitação das obrigações pecuniárias é o pagamento em dinheiro.
+                                         8. A única equiparação feita no art. 9º é a de que se assemelham à garantia mediante
+                                         penhora (de bens próprios ou de terceiros) as garantias consistentes na efetivação de
+                                         depósito em dinheiro ou oferecimento de fiança bancária.
+                                         9. Na Lei 6.830/1980 não se encontram dispositivos outros que possam ao menos
+                                         sugerir que fiança bancária e dinheiro representem bens do mesmo status.
+                                         10. A lei estipula que tanto o depósito em dinheiro quanto a fiança bancária são meios
+                                         de garantia da Ação de Execução Fiscal, da mesma forma que a penhora dos bens
+                                         listados no art. 11 da LEF. Note-se que nivelar dinheiro e fiança bancária à
+                                         penhora é fenômeno absolutamente distinto de equiparar o dinheiro à fiança
+                                         bancária.
+                                         11. Não há como falar em maior liquidez quando o dinheiro - instrumento próprio
+
+
+Documento eletrônico VDA29068784 assinado eletronicamente nos termos do Art.1º §2º inciso III da Lei 11.419/2006
+Signatário(a): MINISTRO Benedito Gonçalves Assinado em: 27/05/2021 16:55:29
+Código de Controle do Documento: 7978b8fa-0691-40a1-aef7-a10820949142
+                                         para quitação das obrigações fiscais - não é oferecido para garantir a Execução Fiscal
+                                         e existe a recusa do ente fazendário sob o argumento de se preferir dinheiro a fiança
+                                         bancária. É evidente que nesse hipótese haverá menor liquidez.
+                                         12. Não consta, no acórdão recorrido, motivação pautada em elementos concretos que
+                                         justifiquem, com base no princípio da menor onerosidade, a exceção à regra.
+                                         13. O órgão colegiado criou na verdade o inexistente princípio da maior conveniência
+                                         em favor do devedor.
+                                         14. Dito de outro modo, a garantia da Execução Fiscal por fiança bancária ou seguro-
+                                         garantia não pode ser feita exclusivamente por conveniência do devedor, quando a
+                                         Fazenda Pública recusar em detrimento do dinheiro o que só pode ser admitido
+                                         se a parte devedora, concreta e especificamente, demonstrar a necessidade de
+                                         aplicação do princípio da menor onerosidade.
+                                         15. Agravo em Recurso Especial conhecido para dar provimento ao Recurso Especial,
+                                         nos termos da fundamentação supra.
+                                         (AREsp 1.547.429/SP, Rel. Ministro HERMAN BENJAMIN, SEGUNDA TURMA,
+                                         julgado em 17/12/2019, DJe 25/5/2020)
+
+                                         TRIBUTÁRIO. EMBARGOS DE DIVERGÊNCIA EM AGRAVO EM RECURSO
+                                         ESPECIAL. EXECUÇÃO FISCAL. PENHORA DE DINHEIRO. PRETENSÃO
+                                         DE SUA SUBSTITUIÇÃO POR FIANÇA BANCÁRIA. GARANTIAS DE
+                                         NATUREZAS DIVERSAS. ACÓRDÃO PARADIGIMA: ERESP. 1.077.039/RJ,
+                                         REL. MIN. MAURO CAMPBELL MARQUES, REL. P/ACÓRDÃO MIN.
+                                         HERMAN BENJAMIN, DJE 12.04.2011. JURISPRUDÊNCIA DO TRIBUNAL
+                                         QUE SE FIRMOU NO MESMO SENTIDO DO ACÓRDÃO EMBARGADO. [...]
+                                         1. A egrégia 1a. Seção desta Corte Superior, ao julgar o EREsp. 1.077.039/RJ, de
+                                         Relatoria do eminente Ministro MAURO CAMPBELL MARQUES, sendo Relator
+                                         para o Acórdão o ilustre Ministro HERMAN BENJAMIN, julgado em 09.02.2011,
+                                         consolidou o entendimento de que a penhora de dinheiro e a fiança bancária não
+                                         possuem o mesmo status, de maneira que a substituição da penhora não deve
+                                         ocorrer de forma automática; essa substituição somente é admissível em casos de
+                                         grande especificidade, o que não ocorre na hipótese vertente.
+                                         [...]
+                                         (AgRg nos EAREsp 415.120/PR, Rel. Ministro NAPOLEÃO NUNES MAIA FILHO,
+                                         PRIMEIRA SEÇÃO, julgado em 13/5/2015, DJe 27/5/2015)
+
+
+                            Assim, à pretensão deduzida incide o óbice da Súmula 83/STJ.
+
+                            Ante o exposto, nego provimento ao agravo interno.
+
+                            É como voto.
+
+
+
+
+Documento eletrônico VDA29068784 assinado eletronicamente nos termos do Art.1º §2º inciso III da Lei 11.419/2006
+Signatário(a): MINISTRO Benedito Gonçalves Assinado em: 27/05/2021 16:55:29
+Código de Controle do Documento: 7978b8fa-0691-40a1-aef7-a10820949142
+                                                             TERMO DE JULGAMENTO
+                                                                   PRIMEIRA TURMA
+                                                                                                               AgInt no AREsp 1.603.875 / SP
+     Número Registro: 2019/0311278-5                                                                                PROCESSO ELETRÔNICO
+
+    Número de Origem:
+    05033340320088260358      20325566020198260000     3000070-08.2013.8.26.0358                                      30000700820138260358
+    358.01.2008.503334 358012008503334 3841/2008 38412008 503334/2008 5033342008
+
+    Sessão Virtual de 08/06/2021 a 14/06/2021
+
+    Relator do AgInt
+    Exmo. Sr. Ministro BENEDITO GONÇALVES
+
+    Presidente da Sessão
+    Exmo. Sr. Ministro BENEDITO GONÇALVES
+
+                                                                       AUTUAÇÃO
+
+     AGRAVANTE               : COMPANHIA PAULISTA DE FORÇA E LUZ
+     ADVOGADOS               : LUIZ GUSTAVO ANTÔNIO SILVA BICHARA E OUTRO(S) - RJ112310
+                               LUCIANO BURTI MALDONADO - SP226171
+                               MARCO FAVINI - SP253373
+                               EDIMARA IANSEN WIECZOREK - SP193216
+     AGRAVADO                : MUNICÍPIO DE MIRASSOL
+     PROCURADOR : EDUARDO STEFAN CLEMENTE - SP232607
+
+     ASSUNTO               : DIREITO TRIBUTÁRIO - DÍVIDA ATIVA
+
+                                                                  AGRAVO INTERNO
+
+     AGRAVANTE : COMPANHIA PAULISTA DE FORÇA E LUZ
+     ADVOGADOS : LUIZ GUSTAVO ANTÔNIO SILVA BICHARA E OUTRO(S) - RJ112310
+                              LUCIANO BURTI MALDONADO - SP226171
+                              MARCO FAVINI - SP253373
+                              EDIMARA IANSEN WIECZOREK - SP193216
+     AGRAVADO              : MUNICÍPIO DE MIRASSOL
+     ADVOGADO              : EDUARDO STEFAN CLEMENTE - SP232607
+
+                                                                          TERMO
+
+               A PRIMEIRA TURMA do Superior Tribunal de Justiça, por unanimidade, decidiu negar
+    provimento ao recurso, nos termos do voto do Sr. Ministro Relator.
+               Os Srs. Ministros Sérgio Kukina, Regina Helena Costa, Gurgel de Faria e Manoel Erhardt
+    (Desembargador convocado do TRF-5ª Região) votaram com o Sr. Ministro Relator.
+               Presidiu o julgamento o Sr. Ministro Benedito Gonçalves.
+Documento eletrônico VDA29259428 assinado eletronicamente nos termos do Art.1º §2º inciso III da Lei 11.419/2006
+Signatário(a): SISTEMA JUSTIÇA - SERVIÇOS AUTOMÁTICOS, Assinado em: 15/06/2021 02:10:06
+Código de Controle do Documento: cfd1ffa5-0a82-4754-8a93-fea5d9e9f895
+                                                           Brasília, 15 de junho de 2021
+
+
+
+
+Documento eletrônico VDA29259428 assinado eletronicamente nos termos do Art.1º §2º inciso III da Lei 11.419/2006
+Signatário(a): SISTEMA JUSTIÇA - SERVIÇOS AUTOMÁTICOS, Assinado em: 15/06/2021 02:10:06
+Código de Controle do Documento: cfd1ffa5-0a82-4754-8a93-fea5d9e9f895
